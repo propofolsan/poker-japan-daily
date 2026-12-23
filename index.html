@@ -259,6 +259,16 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 .calweek button:hover,.calweek button[aria-pressed=true]{box-shadow:none;border-radius:0;background:#244e47;color:#fff}
 @media(max-width:800px){.calweek{grid-template-rows:44px repeat(var(--total),37px) 5px}.calweek button{font-size:20px}.compactLabel b{font-size:13px;letter-spacing:.015em}}
 
+.travelbook{padding:clamp(32px,5vw,74px) 0 30px}
+.travelbook p{color:var(--accent);font:italic 17px var(--en)}
+.travelbook h2{font-size:clamp(23px,3vw,36px);margin:9px 0 24px}
+.travelbook>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5%}
+.travelbook a{display:grid;align-items:center;grid-template-columns:88px 1fr auto;gap:9px;border-top:1px solid var(--line);padding:20px 0;line-height:1.65}
+.travelbook small{font:italic 16px var(--en);color:var(--accent)}
+.travelbook i{font-style:normal;color:var(--accent)}
+@media(max-width:960px){.travelbook>div{display:block}.travelbook a{padding:16px 0}}
+@media(max-width:540px){.travelbook a{grid-template-columns:1fr 20px;gap:5px 10px}.travelbook i{grid-column:2;grid-row:1/3}.travelbook small{font-size:15px}}
+
 .tripfirst,.tripback{max-width:750px;margin:44px auto;line-height:1.85;overflow-wrap:anywhere}
 .tripfirst h2,.tripback h2{font:normal clamp(21px,2.3vw,29px)/1.5 var(--jp);letter-spacing:.035em;margin:8px 0 18px;text-wrap:balance}
 .tripfirst ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;gap:24px;list-style:none}
@@ -287,6 +297,18 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 <nav><a href="#calendar">大会カレンダー</a><a href="#guides">遠征ガイド</a><a href="#saved"><svg viewBox="0 0 20 24" width="15" height="19" aria-hidden="true"><path d="M3 2h14v19l-7-5-7 5Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>保存済み<span id="count"></span></a></nav>
 </div></header>
 <main id="page" tabindex="-1" class="wrap"></main>
+<section class="wrap travelbook" aria-labelledby="reading" id="reading-list">
+<p>Travel notes　/　2027</p><h2 id="reading">遠征の計画を立てる</h2>
+<div><a href="asia-poker-2027.html"><small>Asia 2027</small><span>アジアの大会を休みと泊数から選ぶ</span><i aria-hidden="true">→</i></a>
+<a href="manila-poker-2027.html"><small>Manila</small><span>オカダとパシグ、14日程を会場別に見る</span><i aria-hidden="true">→</i></a>
+<a href="taiwan-poker-2027.html"><small>Taiwan</small><span>台湾の大会日程と台北の会場を比べる</span><i aria-hidden="true">→</i></a>
+<a href="hanoi-poker-2027.html"><small>Hanoi</small><span>ハノイの大会と、宿選びで迷う4会場</span><i aria-hidden="true">→</i></a>
+<a href="korea-poker-2027.html"><small>Korea</small><span>仁川・済州・釜山の年間スケジュール</span><i aria-hidden="true">→</i></a>
+<a href="incheon-shuttle.html"><small>Incheon</small><span>仁川空港からの最終シャトルと深夜の移動</span><i aria-hidden="true">→</i></a>
+<a href="jeju-apt-2027.html"><small>Jeju</small><span>APT済州の成田発着便と宿泊棟を選ぶ</span><i aria-hidden="true">→</i></a>
+<a href="okada-airport.html"><small>Manila</small><span>マニラ空港からオカダへ、深夜はどこに泊まる？</span><i aria-hidden="true">→</i></a>
+<a href="tmt21-taiwan.html"><small>Taipei</small><span>TMT 21のメイン日程とホテル選び</span><i aria-hidden="true">→</i></a>
+<a href="apt-taipei-2027.html"><small>Taipei</small><span>APT台北のGW日程と松山・桃園の選び方</span><i aria-hidden="true">→</i></a></div></section>
 <footer><div class="wrap"><div class="end"><a href="#home">Poker Japan <i>Daily</i></a><a href="#home">トップへ ↑</a></div>
 <p><a class="readmore" href="manila-megastack-2027-trip.html">旅程シミュレーション｜マニラの3泊4日を読む　→</a></p>
 <p>海外ポーカー大会の遠征ガイド　／　2026年12月18〜23日確認</p>
@@ -302,11 +324,11 @@ tpe:{
  route:[
  ["台北松山空港（TSA）から","MRT文湖線で動物園方面へ。松山機場駅から2駅で南京復興駅に着く。乗り換えはない。空港から直接会場へ行くなら、改札を出たら5番出口へ。"],
  ["桃園国際空港（TPE）から","空港MRTで台北駅（A1）へ。ここでいったん降り、徒歩で北門駅（G13）へ移動する。松山新店線の松山方面に乗り、中山・松江南京を経て南京復興駅（G16）で降りる。大きな荷物があれば、A1から北門までの徒歩移動を見込んでおこう。"],
- ["南京復興駅から会場まで","5番出口から復興北路へ。会場の案内では徒歩1〜3分。目的地は地下1階。タクシーでは英語の会場名より、上の住所を見せると番地まで伝えられる。"]],
+ ["南京復興駅から会場まで","5番出口から復興北路へ。会場の交通案内では徒歩1〜3分、公式のよくある質問では約5分。目的地は地下1階なので、出口から受付まではさらに余裕を持ちたい。タクシーでは英語の会場名より、上の住所を見せると番地まで伝えられる。"]],
  hotels:[
  ["兄弟大飯店","駅を目印にしたい人へ","6・7番出口側。ホテルへ先に寄る場合はこのどちらかを使い、会場へ向かうときは5番出口側を目印に。深夜に戻るなら、昼間に地上の経路も歩いておきたい。","https://www.brotherhotel.com.tw/?page_id=3072"],
  ["ホテルメトロポリタン プレミア 台北","松山空港から荷物を運ぶなら","2番出口から徒歩約1分。ホテルの案内では松山空港から車で約10分。これは空港からホテルまでの目安で、会場までは別に移動が必要だ。","https://taipei.hotel-metropolitan.com/access/"]],
- sources:[["Red Space｜所在地と5番出口","https://redspace.tw/contact/"],["台北MRT｜南京復興駅構内図","https://web.metro.taipei/img/ALL/INFOPDF/009.pdf"]]
+ sources:[["Red Space｜所在地と5番出口","https://redspace.tw/contact/"],["Red Space｜よくある質問・徒歩時間","https://booking.redspace.tw/faq"],["台北MRT｜南京復興駅構内図","https://web.metro.taipei/img/ALL/INFOPDF/009.pdf"]]
 },
 cju:{
  name:"済州島",en:"Jeju",country:"韓国",region:"South Korea",zone:"日本との時差なし",venue:"LES A Casino",address:"38, Sinhwayeoksa-ro 304beon-gil, Andeok-myeon, Seogwipo-si, Jeju-do",photo:"朝の光が差す済州島の海岸",
@@ -399,7 +421,7 @@ Object.assign(venues,{
  glp:["ベトナム","ハノイ","Grand Loyal Poker Club","会場はGrand Vista Hanoi内。宿泊先も同じホテルにすると、夜の会場から車を手配せずに部屋へ戻れる。住所は146 Giảng Võ。","Grand Vista Hanoi｜ホテル所在地","https://www.grandvistahanoi.com/contact/"],
  rph:["ベトナム","ハノイ","Royal Poker Club","配車の目的地は195 Khâm Thiên、会場は建物の2階。QuadsのあるRoyal Cityとは離れている。ホテルを探すときは通りの名前と番地で位置を確かめたい。","SoMuchPoker｜Royal Poker Club所在地","https://somuchpoker.com/poker-guides/venue/royal-poker-club"],
  qph:["ベトナム","ハノイ","Quads Hanoi Poker Club","住所は72A Nguyễn Trãi、Royal City内のR6棟2階。目的地に「Royal City」とだけ入れると広い敷地内を歩くことがある。乗車前に運転手に見せるなら「R6, Royal City, 72A Nguyễn Trãi」まで用意しておこう。","Quads Hanoi｜会場公式アクセス","https://quadspoker.vn/contact"],
- glad:["韓国","済州島","Maison Glad Jeju","済州市のメゾングラッド済州コンベンションホール。ホテルの案内では空港から車で約10分、約3.5km。住所は済州市ノヨン路80。APTの会場がある済州神話ワールドとは宿泊エリアが異なる。","Maison Glad Jeju｜ホテル公式アクセス","https://www.glad-hotels.com/maisongladjeju/hotel/location.do"]
+ glad:["韓国","済州島","会場再確認中","日程変更後の会場も再確認中です。施設名と住所を主催者の新しい開催案内で確認してから宿を選んでください。"]
 })
 for(const [id,[country,name,venue]] of Object.entries(venues))cities[id]={country,name,venue}
 const metro="https://metrocardclub.com/big-events/",mob="https://pokerdb.thehendonmob.com/venues/metro-card-club-928/festivals"
@@ -421,7 +443,7 @@ extra.push(
  {id:"infinity-manila",tour:"Infinity Poker",title:"Infinity Poker Manila",city:"mnlTba",start:"08-20",end:"08-29",url:"https://infinitypoker.co/",tip:"マニラで開催予定の10日間。8月20〜22日はAPT Incheon、20〜23日は台湾のWPTと会期が重なる。種目別日程が出るまでは重複する日を移動日に充てられるか分からない。"},
  {id:"aspt-korea",tour:"ASPT",title:"ASPT Korea",city:"icn",start:"01-22",end:"01-31",url:"https://aspt.world/events/aspt-korea-2027/",key:main("01-28","01-31"),tip:"メインの初日は28日と29日が正午、30日が11時と17時。31日11時からDay 2と決勝。APT Jeju Classicと全会期が一致するため、空港コードは仁川のICNか済州のCJUかを確認してから手配しよう。"},
  {id:"infinity-incheon",tour:"Infinity Poker",title:"Infinity Poker Incheon",city:"icn",start:"03-05",end:"03-14",url:"https://infinitypoker.co/editions/incheon",pdf:"https://infinitypoker.co/__l5e/assets-v1/f1e74e32-2c55-43fa-96b1-256e8dabc98e/incheon-2027-schedule.pdf",key:main("03-10","03-14"),tip:"メインは3月10日から。最後の初日組は12日20時開始のターボ。14日11時から決勝卓の予定で、日曜の夜に帰る航空券では最後まで滞在できない可能性がある。"},
- {id:"supercup",tour:"Super Cup",title:"Super Cup in Jeju 8",city:"glad",start:"01-10",end:"01-17",url:"https://www.supercup.world/",key:main("01-13","01-17"),tip:"会期は主催者発表。SoMuchPokerの種目表によると、メインは13〜15日に6つの初日組があり、16日がDay 2、17日が決勝。1月13日までは島内の別会場でKPCも開かれる。",links:[["SoMuchPoker｜主要種目の日程","https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027"]]},
+ {id:"supercup",tour:"Super Cup",title:"Super Cup in Jeju 8",city:"glad",start:"",end:"",postponed:true,url:"https://www.supercup.world/event/index.php",hold:"LightTHREEが日程変更を伝えています。変更後の会期とメインの日程は未確認です。",tip:"すでに端末へ旧日程を保存している場合はご自身で予定を見直してください。保存済みの予定は自動では更新されません。",links:[["LightTHREE｜日程変更の報道（参考）","https://light-three.com/korea-poker-event/"]]},
  {id:"gop-taipei",tour:"GOP",title:"Gods of Poker Taipei",city:"apa",start:"02-12",end:"02-22",url:"https://godsofpoker.com/series/taipei-2027",key:main("02-17","02-22"),tip:"メインの初日は17〜19日の各正午と20日の正午・18時。20日夕方の組から参加し、前泊して決勝の翌日まで滞在するなら、19日着・23日発の4泊。",links:[["GOP｜会場と開催発表","https://godsofpoker.com/news/gop-taipei-2027"]]},
  {id:"cpm5",tour:"CPM",title:"Center-P Poker Master Season 5",city:"cpm",start:"01-03",end:"01-14",secondary:true,url:"https://somuchpoker.com/news/center-point-poker-master-season-5-2027-schedule",key:main("01-08","01-12"),tip:"メインは1月8日11時、9日10時30分と17時30分、10日10時30分と17時の計5組。最終組からなら9日着、13日発で4泊。会期の最後の2日間はメイン終了後になる。",links:[["SoMuchPoker｜会期と会場","https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5"]]},
  {id:"glpc7",tour:"GLPC",title:"Grand Loyal Poker Championship VII",city:"glp",start:"02-13",end:"02-23",secondary:true,url:"https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027",tip:"土曜から翌々週の火曜まで。全期間を前泊と合わせると2月12日着、24日発の12泊。メインだけを目的にする場合、必要な泊数は種目別の日程で変わる。",links:[["Poker Calendar Asia｜会期","https://pokercalendar.asia/en/pokertournaments/grand-loyal-poker-championship-vii-2027/"],["The Hendon Mob｜会場","https://pokerdb.thehendonmob.com/venues/grand-loyal-poker-club-3217"]]},
@@ -463,7 +485,6 @@ for(const [city,start,end,tip] of [
 events.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))
 Object.assign(byId("metro-ppt"),{secondary:true,alt:["02-17","02-22",mob],links:[],tip:"Metro Card Clubの予定は2月21日（日）まで、The Hendon Mobは22日（月）まで。後者ではマニラ・メガスタックの初日と重なる。会場の年間予定は当局の承認が条件。"})
 Object.assign(byId("kpc"),{secondary:true,url:"https://www.kpclive.com/",alt:["01-02","01-14","https://asiapokerhub.com/tours/kpc-poker/kpc-poker-series-jan-2027"],tip:"KPC公式は1月13日まで、AsiaPokerHubは14日まで。主催者によるとメインは5日13時開始。メインの終了時刻は別途確認したい。",links:[["KPC｜メイン初日の案内","https://www.kpclive.com/ko-KR/news/25"]]})
-byId("supercup").tip=byId("supercup").tip.replace("1月13日までは","1月前半には")
 byId("qpc-spring").links[0][0]="AsiaPokerHub｜2月24日開始の掲載"
 const jalWinter="https://www.jal.co.jp/jp/ja/info/2026/inter/asia/second/"
 const cpm5=byId("cpm5")
@@ -602,7 +623,6 @@ for(const [id,no,start] of [["metro-jan",73133,"14:00"],["metro-mar",73135,"14:0
  e.tip+=" The Hendon Mobのメイン欄には"+start+"の記載がある。各日の開始時刻と受付締切は会場の進行表で確認したい。"
 }
 byId("metro-jun").links.push(["The Hendon Mob｜6月の種目欄","https://pokerdb.thehendonmob.com/festival.php?a=r&n=73129"])
-byId("supercup").keySource=byId("supercup").links[0][1]
 cpm5.key.push(["CPM Kick-Off","01-03","01-05"],["CPM Championship","01-05","01-07"],["Super Star Challenge","01-08","01-09"],["CPM Poker Master","01-12","01-14"])
 cpm5.tip+=" 12日はメイン最終日とCPM Poker Masterの初日が重なる。後者の最終日まで滞在するなら、13日の帰国便では早い。"
 byId("manila-special").tip="3月29日（月）〜4月4日（日）は専門媒体が報じた期間。28日着・4月5日発なら8泊の旅程例になる。会場も報道段階で、メインの開催日は未確認。"
@@ -648,7 +668,14 @@ for(const [season,start,end,tip] of [
  addReference({id:"cpm"+season,city:"cpm",tour:"CPM",title:"Center-P Poker Master Season "+season,start,end,url:"https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-"+season,tip:tip+" 全会期の前日に着いて最終日の翌日に出る例で"+nights+"泊。主催者の種目表を確認するまでは、必要な宿泊数は決まりません。"})
 }
 function fullDay(d){return Date.parse("2027-"+d+"T00:00:00Z")}
-events.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))
+for(const [number,edition,start,end,detail,tip] of [
+ [8,"VIII","05-20","05-31","viii","5月22・23日と29・30日の週末を含み、最終日は月曜。"],
+ [9,"IX","08-19","08-30","ix","8月21・22日と28・29日の週末を含み、最終日は月曜。"],
+ [10,"X","10-29","11-08","x-ultimate-showdown","10月から11月にまたがる大会。最終日の翌日に出発するなら、11月9日（火）が現地出発日です。"]
+]){
+ addReference({id:"glpc"+number,city:"glp",tour:"GLPC",title:"Grand Loyal Poker Championship "+edition+(number===10?" · Ultimate Showdown":""),start,end,url:"https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-"+detail+"-2027",tip:tip+" 会期と会場はSoMuchPokerによる参考情報です。メインの開催期間は未確認です。"})
+}
+events.sort((a,b)=>(a.start||"99-99").localeCompare(b.start||"99-99")||a.end.localeCompare(b.end))
 venues.cpm[3]="建物の住所は27 Lê Văn Lương。専門媒体はクラブの所在地を5階とし、大会記事では5・6階を案内しています。受付階は当日の会場案内で確認してください。"
 const hanoiTrip=e=>cities[e.city].name!=="ハノイ"?"":`<section class="tripback"><div class="kicker">Hanoi　／　Arrival</div><h2>空港から宿へ、番地を先に控える</h2>
 <p>ハノイの到着空港はノイバイ（HAN）。JAL国際線は第2ターミナルです。配車の行き先には宿の名前と番地を入れ、下の会場住所は翌日の移動用に別に控えます。</p>
@@ -662,27 +689,31 @@ const mm=s=>s.split("-").map(Number).join("/")
 const span=(a,b)=>mm(a)+" – "+mm(b)
 const names=e=>e.key.map(([t,a,b])=>`${t} ${span(a,b)}`).join("　")
 function rows(list){
- return list.map(e=>`<div class="row"><a class="listing" href="#${e.id}"><div class="term">${listingDate(e)}</div><div class="place">${cities[e.city].name}<small>${cities[e.city].country}</small></div><div class="ename"><strong>${e.title}</strong><small>${e.alt?(names(e)?"参考　"+names(e):"出典ごとの会期を確認"):names(e)||"全会期のみ"}</small></div><div class="venue">${cities[e.city].venue}<small>${blocked(e)?"要確認":e.secondary?"参考情報":e.main||e.id==="megastack"?"旅程計算あり":e.keySource?"会期公式・種目参考":"公式日程"}</small></div>${arr}</a>${save(e)}</div>`).join("")||`<p class="empty">保存した大会はまだありません。大会名の横のしおりを押すと、ここに残せます。</p><a class="action" href="#calendar">大会を探す ${arr}</a>`
+ return list.map(e=>`<div class="row"><a class="listing" href="#${e.id}"><div class="term">${listingDate(e)}</div><div class="place">${cities[e.city].name}<small>${cities[e.city].country}</small></div><div class="ename"><strong>${e.title}</strong><small>${e.alt?(names(e)?"参考　"+names(e):"出典ごとの会期を確認"):e.postponed?"新しい会期の発表待ち":names(e)||"全会期のみ"}</small></div><div class="venue">${cities[e.city].venue}<small>${blocked(e)?"要確認":e.secondary?"参考情報":e.main||e.id==="megastack"?"旅程計算あり":e.keySource?"会期公式・種目参考":"公式日程"}</small></div>${arr}</a>${save(e)}</div>`).join("")||`<p class="empty">保存した大会はまだありません。大会名の横のしおりを押すと、ここに残せます。</p><a class="action" href="#calendar">大会を探す ${arr}</a>`
 }
-function visibleDates(e){
+function unmatchedTerms(e){
  const c=cities[e.city]
  const general=[e.title,e.tour,tags[e.city]||"",e.id==="metro-ppt"?"PPT":"",c.country,c.name,c.venue,c.en,e.id].join(" ").toLowerCase()
- const words=query.toLowerCase().trim().split(/\s+/).filter(w=>!general.includes(w))
+ return query.toLowerCase().trim().split(/\s+/).filter(w=>!general.includes(w))
+}
+function visibleDates(e){
+ const words=unmatchedTerms(e)
  if(!withKey&&!words.length)return candidates(e)
  if(verified&&e.keySource)return []
  return e.key.filter(([n])=>words.every(w=>n.toLowerCase().includes(w))).map(([,a,b])=>[a,b])
 }
 function filtered(){
- return events.filter(e=>(!country||country===cities[e.city].country)&&(!tour||tour===e.tour)&&(!verified||(!e.secondary&&!blocked(e)))&&visibleDates(e).some(([a,b])=>(!month||(+a.slice(0,2)<=+month&&+b.slice(0,2)>=+month))&&(!day||(a<=day&&b>=day))))
+ return events.filter(e=>(!country||country===cities[e.city].country)&&(!tour||tour===e.tour)&&(!verified||(!e.secondary&&!blocked(e)))&&(e.postponed?!month&&!day&&!withKey&&!unmatchedTerms(e).length:visibleDates(e).some(([a,b])=>(!month||(+a.slice(0,2)<=+month&&+b.slice(0,2)>=+month))&&(!day||(a<=day&&b>=day)))))
 }
 const countryNames={vietnam:"ベトナム",philippines:"フィリピン",korea:"韓国",taiwan:"台湾",cambodia:"カンボジア",malaysia:"マレーシア",srilanka:"スリランカ"}
 const countryId=()=>Object.keys(countryNames).find(k=>countryNames[k]===country)
 const calLink=()=>"#calendar"+(countryId()?"/"+countryId():"")
-const candidates=e=>[[e.start,e.end,e.url],...(e.alt?[e.alt]:[])]
+const candidates=e=>e.postponed?[]:[[e.start,e.end,e.url],...(e.alt?[e.alt]:[])]
 const regionShortcuts=()=>`<div class="countries" aria-label="国別カレンダー">${Object.entries(countryNames).map(([id,c])=>`<a href="#calendar/${id}" ${country===c?'aria-current="page"':''}>${c}<small>${events.filter(e=>cities[e.city].country===c).length}</small></a>`).join("")}</div>`
 const altInfo=e=>`<p class="notice">情報源によって会期が異なります。両方の記載を表示し、端末のカレンダーへの書き出しは見合わせています。</p>`+candidates(e).map(([a,b,u])=>ext(u,fmt(a)+"〜"+fmt(b)+"　"+new URL(u).hostname.replace(/^www\./,""))).join("")
 const tags={cpm:"Hanoi CPM Center-P センターポイント",qph:"Hanoi Quads Poker Championship クアッズ",rph:"Hanoi Royal Poker Tour ロイヤル",glp:"Hanoi GLPC グランドロイヤル",pas:"Manila Pasig マニラ パシッグ オルティガス Metro Card Club メトロ MMS",mnl:"Manila オカダ",mnlTba:"Manila",glad:"Jeju チェジュ"}
 function listingDate(e){
+ if(e.postponed)return '<span class="pending">日程変更</span><small>新会期を確認中</small>' 
  if(blocked(e))return `<span class="pending">日程要確認</span><small>${candidates(e).map(([a,b])=>span(a,b)).join(" ／ ")}</small>`
  return `<time>${e.start.replace("-", ".")} – ${e.end.replace("-", ".")}</time><small>${fmt(e.start).split("（")[1][0]}曜から${(full(e.end)-full(e.start))/86400000+1}日間</small>`
 }
@@ -810,19 +841,19 @@ function more(b){
 function brief(e){
  const c=cities[e.city],v=venues[e.city]
  return `<article><div class="pair muted"><a href="${calLink()}">← 大会カレンダー</a>${save(e,true)}</div>
- <div class="brief"><div class="kicker">${e.tour}　/　${c.country}</div><h1>${e.title}</h1><div class="date">${e.alt?"2027年　会期を確認中":range(e)}</div><p>${c.name}　／　${c.venue}</p></div>
+ <div class="brief"><div class="kicker">${e.tour}　/　${c.country}</div><h1>${e.title}</h1><div class="date">${e.alt||e.postponed?"会期を確認中":range(e)}</div><p>${c.name}　／　${c.venue}</p></div>
  ${guideFirst(e)}
  ${e.id==="megastack"?storyLink:""}
  <section class="block"><div class="kicker">${blocked(e)?"Dates under review　日程要確認":e.secondary?"Reference　参考情報":"Festival dates　公式日程"}</div><h2>${e.key.length?"主要種目と宿泊日":"大会の会期と開催地"}</h2>
  ${e.alt?altInfo(e):e.hold?`<p class="notice">${e.hold} 予定の書き出しは保留中です。</p>`:e.secondary?'<p class="notice">日程は外部の大会情報サイトを参照。主催者の最新発表との照合が必要です。</p>':""}
  <p>${e.tip}</p>
  ${e.id==="megastack"?manilaPlan():e.id==="manila-super"?manilaRead():e.id==="aspt-korea"?icnJan:""}
- ${e.key.map(([n,a,b])=>`<div class="plan"><h3>${(e.secondary||e.keySource)&&!n.includes("参考")?"参考　":""}${n}</h3><p>${fmt(a)}〜 ${fmt(b)}</p><div class="note">初日の前泊から最終日翌日までの宿泊例</div><div class="result">${mm(add(a,-1))} 着 → ${mm(add(b,1))} 発　<b>${(full(b)-full(a))/86400000+2}泊</b></div></div>`).join("")||'<p class="note">当サイトでは全会期のみ掲載しています。種目別の開始日や受付締切は主催者の発表をご確認ください。</p>'}
+ ${e.key.map(([n,a,b])=>`<div class="plan"><h3>${(e.secondary||e.keySource)&&!n.includes("参考")?"参考　":""}${n}</h3><p>${fmt(a)}〜 ${fmt(b)}</p><div class="note">初日の前泊から最終日翌日までの宿泊例</div><div class="result">${mm(add(a,-1))} 着 → ${mm(add(b,1))} 発　<b>${(full(b)-full(a))/86400000+2}泊</b></div></div>`).join("")||(e.postponed?'':'<p class="note">当サイトでは全会期のみ掲載しています。種目別の開始日や受付締切は主催者の発表をご確認ください。</p>')}
  ${blocked(e)?"":`<button class="action" id="ics">${e.secondary?"参考日程":"大会の全会期"}をカレンダーに保存 ↓</button>`}</section>
  <section class="block"><div class="kicker">Access</div><h2>${c.venue}</h2>${v?`<p>${v[3]}</p>${v[4]?ext(v[5],v[4]):""}`:`<p>${c.address}</p>${e.city==="icn"?busWidget:""}${c.route.map(([t,p])=>`<h3>${t}</h3><p>${p}</p>`).join("")}<h3>宿泊候補</h3>${c.hotels.map(([t,h,p,url])=>ext(url,t)+(e.city==="icn"?"<p>"+p+"</p>":"")).join("")}${c.sources.map(([t,u])=>ext(u,t)).join("")}`}</section>
  ${manilaStay(e)}${hanoiTrip(e)}
  ${guideExtra(e)}
- <section class="block"><h2>会期・種目・旅程の出典</h2><p class="note">会期確認　2026年12月${checkedDay(e)}日${e.key.length?"　／　種目確認　12月"+(e.keyDay||checkedDay(e))+"日":""}</p>${(e.links||[]).map(([label,url])=>ext(url,label)).join("")}${e.alt?"":ext(e.url,e.secondary?"大会情報サイト｜日程の参照元":e.tour+"｜主催者の発表")}${e.pdf?ext(e.pdf,"主催者の種目別日程（PDF）"):""}${e.id==="tmt21"?ext("https://somuchpoker.com/news/tmt21-2027-schedule-67-million-guarantees","SoMuchPoker｜会場情報"):""}${e.id==="rdpt"?ext("https://www.globalpokerindex.com/tournaments/2027/taiwan/red-dragon-poker-tour-rdpt-taiwan-2027-85766/","Global Poker Index｜会期"):""}${ext(calLink(),"大会カレンダーに戻る").replace('target="_blank"','').replace("↗","←")}</section></article>`
+ <section class="block"><h2>会期・種目・旅程の出典</h2><p class="note">${e.postponed?"変更情報の確認":"会期確認"}　2026年12月${checkedDay(e)}日${e.key.length?"　／　種目確認　12月"+(e.keyDay||checkedDay(e))+"日":""}</p>${(e.links||[]).map(([label,url])=>ext(url,label)).join("")}${e.alt?"":ext(e.url,e.secondary?"大会情報サイト｜日程の参照元":e.tour+"｜主催者の発表")}${e.pdf?ext(e.pdf,"主催者の種目別日程（PDF）"):""}${e.id==="tmt21"?ext("https://somuchpoker.com/news/tmt21-2027-schedule-67-million-guarantees","SoMuchPoker｜会場情報"):""}${e.id==="rdpt"?ext("https://www.globalpokerindex.com/tournaments/2027/taiwan/red-dragon-poker-tour-rdpt-taiwan-2027-85766/","Global Poker Index｜会期"):""}${ext(calLink(),"大会カレンダーに戻る").replace('target="_blank"','').replace("↗","←")}</section></article>`
 }
 
 
@@ -939,8 +970,13 @@ function render(){
  if(country!==newCountry){month=tour=query=day="";verified=withKey=false}
  country=newCountry
  }
+ const reading=document.querySelector("#reading-list")
+ if(reading && page.before && page.after){
+  if(key==="guides")page.before(reading)
+  else page.after(reading)
+ }
  current=events.find(e=>e.id===key)
- document.title=current?current.title+" 2027｜"+cities[current.city].name+"の大会日程・会場｜Poker Japan Daily":key==="calendar"?(country||"アジア")+"のポーカー大会カレンダー 2027｜Poker Japan Daily":title
+ document.title=current?current.title+" 2027｜"+cities[current.city].name+"の大会日程・会場｜Poker Japan Daily":key==="calendar"?(country||"アジア")+"のポーカー大会カレンダー 2027｜Poker Japan Daily":key==="guides"?"海外ポーカー遠征ガイド｜宿とフライトの選び方｜Poker Japan Daily":title
  if(current){page.innerHTML=current.brief?brief(current):article(current);if(current.main){calc(current);$("#flight").onchange=$("#arrival").onchange=()=>calc(current)}if(current.city==="icn")wireBus();if(current.id==="megastack")wireMega();if(!blocked(current))$("#ics").onclick=()=>download(current)}
  else if(["guides","saved","calendar"].includes(key))page.innerHTML=`<div class="inner">${key==="guides"?cards():calendar(key==="saved")}</div>`
  else page.innerHTML=`<section class="hero" aria-label="今号の特集" aria-live="polite">${feature()}</section>${calendar(false,true)}${cards(true)}`
