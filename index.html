@@ -224,6 +224,36 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 .inner:has(.monthboard) .head .muted{font-size:12px}
 }
 @media(max-width:370px){.calbar{gap:2px}.calnav select{font-size:18px;min-width:62px}.switcher button{padding:0 7px}.calweek button{padding:5px 3px}}
+.festival{grid-column:calc(var(--start) + 1)/span var(--length);grid-row:var(--line)}
+.calweek button{justify-content:center;line-height:1.35}
+.calweek button:nth-child(6){background:#f4f8fa}.calweek button:nth-child(7){background:#fcf5f1}
+.calweek button[aria-pressed=true]{box-shadow:inset 0 3px #84552f;background:#efe2c9}
+.calweek button[aria-pressed=true] span{font-weight:700}
+.calheads{font:600 13px/34px sans-serif}
+.storylink{display:block;width:min(100%,750px);margin:38px auto;background:#edf0e8;border-left:3px solid #345f56;padding:22px 5%;line-height:1.8}
+.storylink small,.storylink strong,.storylink span{display:block}
+.storylink small{color:#76512f;letter-spacing:.09em;font-size:12px}
+.storylink strong{font:normal clamp(19px,2.2vw,26px)/1.6 var(--jp);margin:9px 0}
+.storylink span{font-size:14px}
+.readmore{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:800px){
+.calweek{grid-template-rows:36px repeat(var(--total),37px) 5px;min-height:70px}
+.calweek button{font:19px/1.3 var(--en);padding:6px 0}
+.calweek .festival{grid-column:1/-1;grid-row:var(--slot);position:relative;background:transparent;color:#193f39;margin:0;border:0;padding:0 9px;overflow:visible}
+.calweek .festival:after{content:"";position:absolute;left:calc(100% / 7 * var(--start) + 2px);bottom:3px;width:calc(100% / 7 * var(--length) - 4px);height:5px;background:#28594d;border-radius:4px}
+.calweek .festival.ref{color:#274b72}.calweek .festival.ref:after{background:#7299bd}
+.calweek .festival.review{color:#804913}.calweek .festival.review:after{background:repeating-linear-gradient(90deg,#ca9655 0 7px,transparent 7px 10px)}
+.calweek .festival:active{background:#e4eadf}
+.compactLabel{display:flex;justify-content:space-between;align-items:center;gap:4px;line-height:26px}
+.compactLabel b{font-size:13px;line-height:25px;font-weight:550;letter-spacing:0;overflow:hidden;text-overflow:ellipsis}
+.compactLabel small{font:12px/25px sans-serif;white-space:nowrap;flex-shrink:0}
+.legend span:before{border-radius:4px;height:5px;width:17px;vertical-align:middle}.legend span:nth-child(2):before{background:#7299bd;border:0}.legend span:last-child:before{background:repeating-linear-gradient(90deg,#ca9655 0 7px,transparent 7px 10px);border:0}
+.legend{justify-content:center;gap:16px;font-size:12px}
+.calheads{font-size:13px;line-height:30px}
+.calbar{margin-top:8px}
+.calnav select{font-weight:600}
+.inner:has(.monthboard) .head .muted{display:none}
+}
 
 .tripfirst,.tripback{max-width:750px;margin:44px auto;line-height:1.85;overflow-wrap:anywhere}
 .tripfirst h2,.tripback h2{font:normal clamp(21px,2.3vw,29px)/1.5 var(--jp);letter-spacing:.035em;margin:8px 0 18px;text-wrap:balance}
@@ -254,6 +284,7 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 </div></header>
 <main id="page" tabindex="-1" class="wrap"></main>
 <footer><div class="wrap"><div class="end"><a href="#home">Poker Japan <i>Daily</i></a><a href="#home">トップへ ↑</a></div>
+<p><a class="readmore" href="manila-megastack-2027-trip.html">旅程シミュレーション｜マニラの3泊4日を読む　→</a></p>
 <p>海外ポーカー大会の遠征ガイド　／　2026年12月18〜23日確認</p>
 <p>各大会の時刻は現地時間です。予約前に大会・交通機関・宿泊先の最新情報をご確認ください。都市の風景はAIによるイメージです。会場・ホテルの実写ではありません。</p>
 <p>本サイトは大会主催者から独立した旅行情報メディアです。掲載リンクは出典や施設情報の参照用です。</p></div></footer>
@@ -693,7 +724,7 @@ function weekBands(days,data){
  }
  return {segments,lanes:ends.length}
 }
-function barHTML(s,days){
+function barHTML(s,days,i){
  const {e,left,right,lane}=s,c=cities[e.city]
  const pending=blocked(e),ref=e.secondary||(e.keySource&&(withKey||query.trim()&&visibleDates(e)[0].length===2))
  const kind=pending?"review":ref?"ref":"primary"
@@ -703,7 +734,10 @@ function barHTML(s,days){
  const next=right===6&&days[right]!=="12-31"&&inRange(e,add(days[right],1))
  const tourName=({"manila-super":"MSS","megastack":"Megastack","tmt21":"TMT","metro-jan":"MMS","metro-mar":"MMS","metro-may":"MMS","metro-jul":"MMS","metro-apr":"Metro Summer","okada-millions":"Okada Millions","manila-special":"Manila Special","triton-one":"Triton ONE","triton-shr":"Triton SHR"})[e.id]||e.tour
  const shortCity=c.name.startsWith("都市")?c.country:c.name
- return `<a class="festival ${kind}${prior?" prior":""}${next?" next":""}" href="#${e.id}" style="grid-column:${left+1}/${right+2};grid-row:${lane+2}" title="${label}" aria-label="${label}">${pending?"? ":ref?"◇ ":""}<span class="compactLabel">${tourName} · ${shortCity}</span><span class="wideLabel">${shortCity}　${e.title}</span></a>`
+ const daysLabel=+days[left].slice(-2)+(left===right?"日":"–"+Number(days[right].slice(-2))+"日")
+ const token=pending?"要確認":ref?"参考":""
+ const badge=tourName==="Metro Card Club"?"Metro":tourName
+ return `<a class="festival ${kind}${prior?" prior":""}${next?" next":""}" href="#${e.id}" style="--start:${left};--length:${right-left+1};--slot:${i+2};--line:${lane+2}" title="${label}" aria-label="${label}"><span class="compactLabel"><b>${badge}　${shortCity}</b><small>${token}　${daysLabel}</small></span><span class="wideLabel">${pending?"? ":ref?"◇ ":""}${shortCity}　${right===left?badge:e.title}</span></a>`
 }
 function grid(){
  const board=viewMode==="month",m=board?activeMonth():+month
@@ -716,14 +750,14 @@ function grid(){
  for(let i=0;i<total+offset;i+=7){
   const days=Array.from({length:7},(_,j)=>i+j<offset||i+j>=offset+total?"":add(first,i+j-offset))
   const {segments,lanes}=weekBands(days,data)
-  weeks+=`<div class="calweek" style="--tracks:${Math.max(1,lanes)}">${days.map((d,j)=>{
+  weeks+=`<div class="calweek" style="--tracks:${Math.max(1,lanes)};--total:${Math.max(1,segments.length)}">${days.map((d,j)=>{
    const pos=`grid-column:${j+1};grid-row:1/-1`
    if(!d)return `<i class="offdate" style="${pos}"></i>`
    const n=data.filter(e=>inRange(e,d)).length
-   return `<button style="${pos}" data-day="${d}" aria-pressed="${day===d}" aria-label="${fmt(d)} ${n}件"><span>${+d.slice(-2)}</span>${n?`<small>${n}</small>`:""}</button>`
-  }).join("")}${segments.map(s=>barHTML(s,days)).join("")}</div>`
+   return `<button style="${pos}" data-day="${d}" aria-pressed="${day===d}" aria-label="${fmt(d)} ${n}件"><span>${+d.slice(-2)}</span></button>`
+  }).join("")}${segments.map((s,i)=>barHTML(s,days,i)).join("")}</div>`
  }
- return controls+`<div class="legend"><span>公式</span><span>◇ 参考</span><span>? 日程要確認</span></div><div class="monthboard" aria-label="2027年${m}月の大会"><div class="calheads">${[..."月火水木金土日"].map(x=>`<span>${x}</span>`).join("")}</div>${weeks}</div><div class="calfoot"><span>日付で当日の一覧、帯で大会の詳細を表示。数字は候補を含む大会数です。</span>${day?'<button data-resetday>月全体に戻す</button>':""}</div>`
+ return controls+`<div class="legend"><span>公式</span><span>参考</span><span>日程要確認</span></div><div class="monthboard" aria-label="2027年${m}月の大会"><div class="calheads">${[..."月火水木金土日"].map(x=>`<span>${x}</span>`).join("")}</div>${weeks}</div><div class="calfoot"><span>日付を押すとその日の大会一覧、会期の帯を押すと詳細が開きます。</span>${day?'<button data-resetday>月全体に戻す</button>':""}</div>`
 }
 function wireMonth(){
  $("#month").onchange=e=>{month=e.target.value;day="";refresh()}
@@ -774,6 +808,7 @@ function brief(e){
  return `<article><div class="pair muted"><a href="${calLink()}">← 大会カレンダー</a>${save(e,true)}</div>
  <div class="brief"><div class="kicker">${e.tour}　/　${c.country}</div><h1>${e.title}</h1><div class="date">${e.alt?"2027年　会期を確認中":range(e)}</div><p>${c.name}　／　${c.venue}</p></div>
  ${guideFirst(e)}
+ ${e.id==="megastack"?storyLink:""}
  <section class="block"><div class="kicker">${blocked(e)?"Dates under review　日程要確認":e.secondary?"Reference　参考情報":"Festival dates　公式日程"}</div><h2>${e.key.length?"主要種目と宿泊日":"大会の会期と開催地"}</h2>
  ${e.alt?altInfo(e):e.hold?`<p class="notice">${e.hold} 予定の書き出しは保留中です。</p>`:e.secondary?'<p class="notice">日程は外部の大会情報サイトを参照。主催者の最新発表との照合が必要です。</p>':""}
  <p>${e.tip}</p>
@@ -844,11 +879,13 @@ function feature(){
  <div class="feature"><div class="kicker">${c.en} &nbsp;/&nbsp; ${c.region}</div><h1>${e.headline}</h1><p class="sub">${e.title} 2027</p><p class="date">${range(e)}</p><p class="dek">${e.deck}</p><a class="action" href="#${e.id}">遠征ガイドを読む ${arr}</a>
  <div class="ctrl"><div class="pager">0${slide+1}<div class="track"><span style="margin-left:${slide*100/3}%"></span></div><b>03</b></div><div class="controls"><button aria-label="前の特集" data-step="-1">${arr}</button><button aria-label="次の特集" data-step="1">${arr}</button></div></div></div>`
 }
+const storyLink=`<a class="storylink" href="manila-megastack-2027-trip.html"><small>旅程シミュレーション　／　マニラ</small><strong>金曜の成田から、3泊4日で。　→</strong><span>土曜の正午に間に合わせるには？ 架空の旅行者と、深夜のチェックインから月曜の帰国までをたどります。</span></a>`
 function cards(home=false){
  const h=home?"h2":"h1"
  return `<section class="section"><div class="head"><${h}>都市別ガイド<small>Destinations</small></${h}></div><div class="cards">${["cju","tpe","icn"].map(k=>{
  const c=cities[k],list=original.filter(e=>e.city===k)
  return `<div><a class="scene" href="#${list[0].id}">${photo(k)}</a><div class="sub">${c.en}</div><h3>${c.name}</h3>${list.map(e=>`<a href="#${e.id}">${+e.start.slice(0,2)}月　${e.title} ${arr}</a>`).join("")}</div>`}).join("")}</div>
+ ${storyLink}
  <div class="spring-index"><div class="kicker">Manila & Pasig　／　2027 春</div><h3><a href="#megastack">マニラで迎える日曜、パシグで始まる月曜 ${arr}</a></h3><p>2つの大会をつなぐ宿選び。成田の夕方便と羽田の深夜便で、最初に必要な一泊を確かめる。</p>
  <a href="#megastack" class="source">3月4〜7日　マニラ・メガスタックのメインと宿泊計算 ${arr}</a>
  <a href="#metro-mar" class="source">3月8〜14日　パシグの宿と会場への移動 ${arr}</a>
