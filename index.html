@@ -254,6 +254,10 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 .calnav select{font-weight:600}
 .inner:has(.monthboard) .head .muted{display:none}
 }
+.calweek{grid-template-rows:44px repeat(var(--tracks),29px) 7px;background:linear-gradient(to right,transparent 71.42857%,#f4f8fa 71.42857% 85.71429%,#fcf5f1 85.71429%)}
+.calweek button{border-right:0;align-items:center;justify-content:center;min-height:44px}
+.calweek button:hover,.calweek button[aria-pressed=true]{box-shadow:none;border-radius:0;background:#244e47;color:#fff}
+@media(max-width:800px){.calweek{grid-template-rows:44px repeat(var(--total),37px) 5px}.calweek button{font-size:20px}.compactLabel b{font-size:13px;letter-spacing:.015em}}
 
 .tripfirst,.tripback{max-width:750px;margin:44px auto;line-height:1.85;overflow-wrap:anywhere}
 .tripfirst h2,.tripback h2{font:normal clamp(21px,2.3vw,29px)/1.5 var(--jp);letter-spacing:.035em;margin:8px 0 18px;text-wrap:balance}
@@ -754,7 +758,7 @@ function grid(){
    const pos=`grid-column:${j+1};grid-row:1/-1`
    if(!d)return `<i class="offdate" style="${pos}"></i>`
    const n=data.filter(e=>inRange(e,d)).length
-   return `<button style="${pos}" data-day="${d}" aria-pressed="${day===d}" aria-label="${fmt(d)} ${n}件"><span>${+d.slice(-2)}</span></button>`
+   return `<button style="grid-column:${j+1};grid-row:1" data-day="${d}" aria-pressed="${day===d}" aria-label="${fmt(d)} ${n}件"><span>${+d.slice(-2)}</span></button>`
   }).join("")}${segments.map((s,i)=>barHTML(s,days,i)).join("")}</div>`
  }
  return controls+`<div class="legend"><span>公式</span><span>参考</span><span>日程要確認</span></div><div class="monthboard" aria-label="2027年${m}月の大会"><div class="calheads">${[..."月火水木金土日"].map(x=>`<span>${x}</span>`).join("")}</div>${weeks}</div><div class="calfoot"><span>日付を押すとその日の大会一覧、会期の帯を押すと詳細が開きます。</span>${day?'<button data-resetday>月全体に戻す</button>':""}</div>`
