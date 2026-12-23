@@ -123,19 +123,19 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 .flags{margin:18px 0 20px}.flags label,.flags input{cursor:pointer}.flags input{margin:0 8px 0 0;accent-color:var(--accent);vertical-align:middle}
 .flags .note{margin-left:auto}
 .stats{justify-content:space-between;margin:18px 0 8px}.stats b{font:24px var(--en);color:var(--accent);margin-right:4px}.stats button{font-size:12px;color:var(--soft);text-decoration:underline;text-underline-offset:4px}
-.monthgrid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:1px;background:var(--line);border:1px solid var(--line);margin:22px 0 5px}
-.monthgrid>*{background:var(--paper);height:58px;line-height:1.35;padding:6px 0;font:19px var(--en)}
-.monthgrid span,.monthgrid i{background:#eeece4}.monthgrid span{height:31px;font:12px/1.6 sans-serif}
-.monthgrid small{font:11px/1.4 sans-serif;display:block;color:var(--accent)}
-.monthgrid button[aria-pressed=true],.monthgrid button:hover{color:white;background:var(--ink)}
-.monthgrid button[aria-pressed=true] small,.monthgrid button:hover small{color:#f6d6af}
+
+
+
+
+
+
 .listing{grid-template-columns:17% 15% 40% 1fr 46px;gap:0}
 .listing>div{padding-right:14px}.listing small{display:block;font:12px/1.7 Arial,sans-serif;color:var(--soft);margin-top:4px;letter-spacing:.025em}
 .listing .venue{line-height:1.5}.listing .venue small{color:var(--accent)}
 .listing time{font-size:21px}.listing strong{font-size:clamp(20px,1.93vw,27px)}.listing .place{font-size:17px;letter-spacing:.02em}
 .more{margin:26px auto}.brief{padding:55px 0 42px;border-bottom:1px solid var(--line)}.brief h1{font:clamp(35px,5vw,64px)/1.1 var(--en);letter-spacing:-.04em;margin:20px 0}.brief .date{font-size:17px}.notice{background:#f2ecdf;padding:15px}.homecal .head a{font-size:13px}
 @media(max-width:1000px){.listing time{font-size:17px}.listing .arrow{display:none}.listing{grid-template-columns:19% 16% 41% 24%}}
-@media(max-width:800px){.filters{grid-template-columns:1fr 1fr;gap:7px 15px;font-size:14px}.filters input::placeholder{font-size:12px}.flags{gap:6px 14px;margin:12px 0;font-size:12px}.flags .note{margin:0;width:100%}.listing{grid-template-columns:max-content 1fr;gap:6px 12px}.listing>div{padding:0}.listing .term small,.listing .place small{display:none}.listing .place{font-size:14px}.listing .ename,.listing .venue{grid-column:1/-1}.listing .venue small{display:inline;margin-left:10px}.listing strong{font-size:23px}.listing .venue{font-size:12px}.row{align-items:start}.save{margin:11px 0 0}.pair .save{margin:0}.homecal .head{flex-direction:row;align-items:center}.homecal .head a{font-size:12px;letter-spacing:0;gap:8px;padding:0}.homecal .head a svg{width:18px}.homecal .head h2{font-size:23px}.homecal .head small{display:none}.monthgrid>*{height:49px;font-size:16px}.stats{margin-top:10px}.brief{padding:28px 0}.brief .date{font-size:14px}}
+@media(max-width:800px){.filters{grid-template-columns:1fr 1fr;gap:7px 15px;font-size:14px}.filters input::placeholder{font-size:12px}.flags{gap:6px 14px;margin:12px 0;font-size:12px}.flags .note{margin:0;width:100%}.listing{grid-template-columns:max-content 1fr;gap:6px 12px}.listing>div{padding:0}.listing .term small,.listing .place small{display:none}.listing .place{font-size:14px}.listing .ename,.listing .venue{grid-column:1/-1}.listing .venue small{display:inline;margin-left:10px}.listing strong{font-size:23px}.listing .venue{font-size:12px}.row{align-items:start}.save{margin:11px 0 0}.pair .save{margin:0}.homecal .head{flex-direction:row;align-items:center}.homecal .head a{font-size:12px;letter-spacing:0;gap:8px;padding:0}.homecal .head a svg{width:18px}.homecal .head h2{font-size:23px}.homecal .head small{display:none}.stats{margin-top:10px}.brief{padding:28px 0}.brief .date{font-size:14px}}
 
 .countries{display:flex;flex-wrap:wrap;gap:10px 28px;border-block:1px solid var(--line);margin-bottom:16px;padding:15px 0;font-size:14px}
 .countries a[aria-current],.pending{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
@@ -143,8 +143,109 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 .waitlist{margin:48px 0 4px;font-size:24px}.waitlist+.note{margin-bottom:22px}
 .detailstats{color:var(--soft);margin-left:1.2em;font-size:12px}
 .source{overflow-wrap:anywhere;gap:14px}
-@media(max-width:800px){.countries{gap:8px 18px;font-size:13px}.countries small{font-size:15px}.listing .term:has(.pending){grid-column:1/-1}.listing .term .pending+small{display:block}.detailstats{display:block;margin:0}.stats{gap:7px}.flags .note{margin-top:4px}.waitlist{font-size:21px}.monthgrid small{font-size:10px}}
+@media(max-width:800px){.countries{gap:8px 18px;font-size:13px}.countries small{font-size:15px}.listing .term:has(.pending){grid-column:1/-1}.listing .term .pending+small{display:block}.detailstats{display:block;margin:0}.stats{gap:7px}.flags .note{margin-top:4px}.waitlist{font-size:21px}}
 
+.transit{margin:26px 0}.transit label{display:block;font-size:14px;margin:12px 0}
+.transit select,.transit input{display:block;width:100%;min-width:0;max-width:100%;font-family:inherit;line-height:1.5;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:0;min-height:46px;padding:9px 10px;margin-top:5px}
+#busResult{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-block:1px solid var(--line);padding:14px 0;margin:18px 0;font-variant-numeric:tabular-nums}
+@media(max-width:800px){#busResult{grid-template-columns:minmax(0,1fr)}.brief h1,.ename,.source,.plan,.listing strong{overflow-wrap:anywhere}.plan{min-width:0}.filters select,.filters input{font-size:16px;min-height:44px}.listing .term:has(.pending){min-width:0}.flags label,.countries a{display:inline-flex;align-items:center;min-height:44px}.countries{row-gap:0}.block table{width:100%}}
+.spring-index{margin:48px 0 28px;padding:32px 0 0;border-top:1px solid var(--ink);max-width:880px}
+.spring-index h3{font-size:clamp(23px,3vw,35px);margin:14px 0}
+.spring-index p{max-width:42em;margin-bottom:22px}
+@media(max-width:800px){
+.stats button[data-clear],.stats button,.source,.guide-link{min-height:44px;align-items:center}
+.flags input[type=checkbox]{width:18px;height:18px;flex-shrink:0;margin-right:7px}
+.stats button{padding:6px 4px;flex-shrink:0}
+.spring-index{margin-top:32px;padding-top:24px}
+.spring-index .source,.transit select{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.plan .result{font-size:17px;line-height:1.8}
+}
+.refine{border-block:1px solid var(--line)}
+.refine summary{cursor:pointer;font-size:14px;display:flex;justify-content:space-between;align-items:center;min-height:46px}
+.refine summary::-webkit-details-marker{display:none}
+.refine summary:after{content:"＋";font-size:19px}
+.refine[open] summary:after{content:"−"}
+.refine .filters{grid-template-columns:1fr 1fr 2fr}
+.calbar,.calnav,.legend,.calfoot,.switcher{display:flex;align-items:center}
+.calbar,.calfoot{justify-content:space-between;gap:8px}
+.calbar{margin:19px 0 10px}
+.calbar button,.calfoot button{min-height:44px;min-width:44px}
+.calnav{gap:8px}
+.calnav button{font:28px var(--en);border:1px solid var(--line);border-radius:50%;height:44px}
+.calnav button:disabled{opacity:.28;cursor:default}
+.calnav select{font:24px var(--jp);text-align:center;padding:2px 5px;height:44px;min-width:85px;border:0;cursor:pointer}
+.switcher{background:#ebeae2;border-radius:6px;padding:3px}
+.switcher button{padding:0 22px;font-size:14px;letter-spacing:.06em;border-radius:4px}
+.switcher button[aria-pressed=true]{background:#203e39;color:#fff}
+.legend{gap:17px;margin:14px 0 10px;font-size:12px;color:#484c47}
+.legend span:before{content:"";width:10px;height:10px;display:inline-block;margin-right:6px;border-radius:2px;background:#28544d}
+.legend span:nth-child(2):before{background:#dbe6f0;border:1px solid #738b9f}
+.legend span:last-child:before{background:#faecd9;border:1px dashed #9b6536}
+.calheads,.calweek{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.monthboard{border:1px solid var(--line);background:#fffefa;border-radius:6px;overflow:hidden}
+.calheads{font:14px/36px var(--jp);text-align:center;background:#efeee7}
+.calweek{border-top:1px solid var(--line);grid-template-rows:38px repeat(var(--tracks),29px) 7px;min-height:95px}
+.calweek button,.offdate{display:flex;align-items:flex-start;justify-content:space-between;padding:6px 10px;min-width:0;border-right:1px solid var(--line);font:20px/1.2 var(--en);font-variant-numeric:tabular-nums}
+.calweek button:nth-child(7),.offdate:nth-child(7){border:0}
+.calweek button small{font:12px/20px sans-serif;color:var(--soft)}
+.calweek button:nth-child(6),.calheads span:nth-child(6){color:#255478;background:#eaf0f54d}
+.calweek button:nth-child(7),.calheads span:nth-child(7){color:#a03931;background:#fff2ed80}
+.offdate{background:#f4f3ed}
+.calweek button:hover,.calweek button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #966136;background:#fcf0d8}
+.calweek button:focus-visible,.festival:focus-visible{outline:2px solid #a65b20;outline-offset:-2px}
+.festival{z-index:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:13px/24px sans-serif;margin:1px 3px 2px;padding:0 8px;background:#28544d;color:#fff;border-radius:4px;letter-spacing:.01em}
+.festival.ref{background:#dce8f2;color:#214668}
+.festival.review{color:#764414;background:#fcf0dd;border:1px dashed #b98653;line-height:22px}
+.festival.prior{margin-left:0;border-top-left-radius:0;border-bottom-left-radius:0}
+.festival.next{margin-right:0;border-top-right-radius:0;border-bottom-right-radius:0}
+.festival:hover{color:#fff;background:#111e1c}
+.compactLabel{display:none}
+.calfoot{margin:9px 0 12px;color:var(--soft);font-size:12px}
+.calfoot button{flex-shrink:0;color:var(--accent);text-decoration:underline}
+#rows{scroll-margin-top:85px}
+@media(max-width:800px){
+.refine .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+.refine #query{grid-column:1/-1}
+.calbar{margin:12px 0 9px}
+.switcher button{padding:0 11px;font-size:13px;letter-spacing:0}
+.calnav{gap:2px}
+.calnav select{font-size:20px;min-width:68px;padding:0}
+.calweek{grid-template-rows:32px repeat(var(--tracks),25px) 4px;min-height:70px}
+.calweek button,.offdate{font-size:16px;padding:5px 4px}
+.calweek button small{font-size:10px;line-height:18px}
+.calheads{font:12px/28px sans-serif}
+.festival{font-size:12px;line-height:22px;padding:0 4px;margin:1px 2px 2px}
+.festival.review{line-height:20px}
+.compactLabel{display:inline}.wideLabel{display:none}
+.legend{gap:11px;margin-top:8px;font-size:11px}
+.calfoot{line-height:1.6}
+.inner:has(.monthboard){padding-top:24px}
+.inner:has(.monthboard) .head{margin-bottom:12px;gap:3px}
+.inner:has(.monthboard) .head .muted{font-size:12px}
+}
+@media(max-width:370px){.calbar{gap:2px}.calnav select{font-size:18px;min-width:62px}.switcher button{padding:0 7px}.calweek button{padding:5px 3px}}
+
+.tripfirst,.tripback{max-width:750px;margin:44px auto;line-height:1.85;overflow-wrap:anywhere}
+.tripfirst h2,.tripback h2{font:normal clamp(21px,2.3vw,29px)/1.5 var(--jp);letter-spacing:.035em;margin:8px 0 18px;text-wrap:balance}
+.tripfirst ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;gap:24px;list-style:none}
+.tripfirst li{padding:11px 0 0;border-top:1px solid var(--line);font-size:14px}
+.tripfirst b{display:block;margin-bottom:5px;color:#82512e;font-weight:600;white-space:nowrap}
+.tripback{border-top:1px solid var(--line);padding-top:35px}
+.tripback p{margin:14px 0}
+.tripback table{table-layout:fixed;border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums;line-height:1.5}
+.tripback table :is(th,td){text-align:left;font-size:clamp(12px,3.4vw,15px);padding:11px 3px;vertical-align:middle;letter-spacing:0}
+.tripback table tr>:first-child{width:30%}
+.tripback table tbody th{color:var(--ink);font-weight:500}
+.triplinks{display:flex;align-items:center;flex-wrap:wrap;gap:0 22px}
+.triplink{display:inline-flex;align-items:center;gap:.4em;font-size:13px;color:#82512e;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+@media(max-width:680px){
+.tripfirst,.tripback{margin:28px auto}
+.tripfirst ol{display:block}
+.tripfirst li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;font-size:14px;padding:11px 0;line-height:1.75}
+.tripfirst b{font-size:12px;margin-top:2px}
+.tripfirst h2,.tripback h2{margin-bottom:12px}
+.tripback table :is(th,td){padding:10px 1px}
+}
 </style></head>
 <body>
 <header><div class="wrap bar">
@@ -153,7 +254,7 @@ th{font-weight:400;color:var(--accent);font-size:13px}
 </div></header>
 <main id="page" tabindex="-1" class="wrap"></main>
 <footer><div class="wrap"><div class="end"><a href="#home">Poker Japan <i>Daily</i></a><a href="#home">トップへ ↑</a></div>
-<p>海外ポーカー大会の遠征ガイド　／　2026年12月18日確認</p>
+<p>海外ポーカー大会の遠征ガイド　／　2026年12月18〜23日確認</p>
 <p>各大会の時刻は現地時間です。予約前に大会・交通機関・宿泊先の最新情報をご確認ください。都市の風景はAIによるイメージです。会場・ホテルの実写ではありません。</p>
 <p>本サイトは大会主催者から独立した旅行情報メディアです。掲載リンクは出典や施設情報の参照用です。</p></div></footer>
 <div role="status" id="notice"></div>
@@ -307,81 +408,361 @@ for(const e of extra){
 events.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))
 
 
+// 会期は現地時間。主催者の年間画像に施設名はないため、APTの会場を流用しない。
+const byId=id=>events.find(e=>e.id===id)
+for(const [city,name,en] of [["pus","釜山","Busan"],["icnPending","仁川","Incheon"]]){
+ const venue="会場確認中"
+ cities[city]={name,venue,country:"韓国",en}
+ venues[city]=["韓国",name,venue,"主催者の年間告知で確認できるのは都市と会期まで。ホテルを選ぶ前に、個別の大会案内で施設名と最寄り駅を確かめたい。"]
+}
+for(const [city,start,end,tip] of [
+ ["pus","02-26","02-28","金曜から日曜までの3日間。木曜に前泊して月曜に出発する場合は、2月25日着、3月1日発の4泊。"],
+ ["icnPending","04-16","04-25","4月21〜25日はAPT台北と重なる。仁川の最終日と台北のメイン初日はともに25日。"],
+ ["icnPending","08-27","09-05","前週のAPT仁川は8月22日に閉幕。2大会の間には23〜26日の4日間がある。会場が同じとは限らない。"],
+ ["icnPending","12-03","12-12","初日と最終日が別の週末に分かれる。金曜の到着で間に合うかは種目別の開始時刻を確認してから判断したい。"]
+]){
+ const m=start.slice(0,2)
+ events.push({id:"ajpc-"+m,title:"AJPC Samurai Circuit "+cities[city].en+" · "+Number(m)+"月",tour:"AJPC",city,start,end,brief:true,key:[],tip,
+ url:"https://samurai.ajpc.jp/site/cms/wp-content/uploads/2026/12/"+m+".png",links:[["AJPC｜年間スケジュール","https://samurai.ajpc.jp/"]]})
+}
+events.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))
+Object.assign(byId("metro-ppt"),{secondary:true,alt:["02-17","02-22",mob],links:[],tip:"Metro Card Clubの予定は2月21日（日）まで、The Hendon Mobは22日（月）まで。後者ではマニラ・メガスタックの初日と重なる。会場の年間予定は当局の承認が条件。"})
+Object.assign(byId("kpc"),{secondary:true,url:"https://www.kpclive.com/",alt:["01-02","01-14","https://asiapokerhub.com/tours/kpc-poker/kpc-poker-series-jan-2027"],tip:"KPC公式は1月13日まで、AsiaPokerHubは14日まで。主催者によるとメインは5日13時開始。メインの終了時刻は別途確認したい。",links:[["KPC｜メイン初日の案内","https://www.kpclive.com/ko-KR/news/25"]]})
+byId("supercup").tip=byId("supercup").tip.replace("1月13日までは","1月前半には")
+byId("qpc-spring").links[0][0]="AsiaPokerHub｜2月24日開始の掲載"
+const jalWinter="https://www.jal.co.jp/jp/ja/info/2026/inter/asia/second/"
+const cpm5=byId("cpm5")
+cpm5.alt=["01-13","01-14","https://pokercalendar.asia/en/pokertournaments/center-p-poker-master-season-5/"]
+cpm5.tip="SoMuchPokerとPoker Calendar Asia本文の会期は1月3〜14日。後者の見出しは13〜14日で、本文と一致しない。以下はSoMuchPokerの参考日程。"+cpm5.tip+" 9日（土）のJL751は成田18時発、ハノイ22時25分着。宿には深夜到着を伝えておきたい。13日（水）のJL752は23時55分発、成田着は翌14日6時40分。いずれもJALの冬ダイヤでは毎日運航。"
+cpm5.links.push(["JAL｜ハノイ線の運航計画",jalWinter])
+const mss=byId("manila-super"),mega=byId("megastack")
+mss.key.push(["#7 Super Stack","01-23","01-24"],["#34 Mystery Bounty","01-28","01-30"])
+mega.key.push(["#11 Mystery Bounty","02-24","02-25"],["#56 Mystery Bounty","03-03","03-04"])
+mega.tip="メインは3月4・5・6日の正午開始（受付終了19:10）と6日19時開始（同23:40）。決勝は7日11時から。#56の決勝とメイン初日Aは4日正午に重なる。決勝翌日に帰るなら8日発。"
+mss.tip="土曜の夜、最終組の受付が閉まるのは21時40分。成田を同日18時に出るJL745便は、定刻でも25分遅い。土曜の朝から部屋で休むなら、金曜の夜にマニラへ着く便を選びたい。"
+mss.links=[["JAL｜東京発着の冬ダイヤ",jalWinter],["JAL｜マニラ空港のターミナル","https://www.jal.co.jp/jp/ja/inter/airport/mnl/info/index.html"],["PokerStars Live Manila｜館内の位置","https://www.pokerstarslivemanila.com/venue//"],["Solaire｜Entertainment Cityの所在地","https://sec.solaireresort.com/about-us?language_content_entity=en"]]
+const manilaRead=()=>`<div class="plan"><h3>1月30日（土）に合わせるなら</h3>
+<p><b>3泊で、朝から部屋を使う。</b> 29日（金）成田18:00発のJL745で同日22:05着。宿は29日から2月1日まで。チェックインが午前0時を過ぎても部屋を確保できるよう、宿へ到着予定を伝えておく。</p>
+<p><b>2泊で、土曜の朝に着く。</b> 29日夜に羽田へ向かい、日付が変わった30日1:45発のJL077で5:45着。正午まで6時間15分。30日からの予約では早朝に入室できるとは限らない。荷物預かりと早朝入室の条件を事前に確認しよう。</p></div>
+<h3>メイン #32　初日別の前泊と受付</h3>
+${[["A","28日（木）","12:00","17:20","27","5"],["B","29日（金）","12:00","17:20","28","4"],["C","30日（土）","12:00","17:20","29","3"],["D","30日（土）","18:00","21:40","29","3"]].map(([g,d,t,r,a,n])=>`<p><b>${g}　1月${d}${t}</b>　受付終了 ${r}<br>1月${a}日から2月1日まで ${n}泊</p>`).join("")}
+<p>#34の決勝とCは30日正午に重なる。メイン決勝は31日（日）正午開始。終了時刻を見込んで日曜夜の航空券を取ると、間に合わない可能性がある。</p>
+<h3>空港から部屋へ、部屋から会場へ</h3>
+<p>JALはマニラ空港の第3ターミナルに到着。車で15〜30分というオカダの目安はパールロビーまで。常設ルームはコーラル棟のCoral Lounge横にある。大会受付の場所は当日、館内で確認を。</p>
+<p>深夜に車を待たずに休みたいなら会場と同じオカダ。別のホテルを選ぶなら、Solaire Resort Entertainment City（1 Asean Avenue）も候補。宿泊費に深夜の往復配車を加えて比べたい。</p>
+<h3>月曜に東京へ戻るなら</h3><p>2月1日（月）マニラ9:40発のJL746は成田14:45着。同日23:30発のJL078は羽田着が2日（火）4:30。月曜中に日本へ戻れるのは前者だ。</p>
+<p class="note">時刻はすべて現地時間。掲載したJALの4便は冬ダイヤ（2026年10月25日〜2027年3月27日）で毎日運航。泊数は試算。空席・室料は未確認。</p>`
+const checked19=new Set(["metro-jan","metro-ppt","metro-mar","metro-apr","metro-may","metro-jun","metro-jul","infinity-manila","amc-hanoi","qpc-spring","qpc-summer","qpc-autumn","qpc-winter","rpt-march","rpt-summer","rpt-september","rpt-final","cpm5","glpc7","manila-super","megastack","okada-millions","kpc"])
+
+const blocked=e=>!!(e.alt||e.hold||e.postponed)
+const checked23=new Set("incheon jeju-classic taipei metro-jan metro-ppt metro-mar metro-apr metro-may metro-jun metro-jul infinity-manila infinity-incheon aspt-korea manila-super megastack okada-millions amc-hanoi qpc-spring qpc-autumn qpc-summer qpc-winter rpt-march rpt-summer rpt-september rpt-final cpm5 glpc7 kpc dream-malaysia dream-sri-lanka".split(" "))
+const checkedDay=e=>checked23.has(e.id)?23:checked19.has(e.id)||e.tour==="AJPC"?19:18
+cities.vnPending={name:"都市確認中",venue:"会場確認中",country:"ベトナム",en:"Vietnam"}
+venues.vnPending=["ベトナム","都市確認中","会場確認中","開催国のみ参考掲載。到着空港や宿泊エリアは、主催者が都市と会場を発表してから選びたい。"]
+function addReference(e){
+ checked23.add(e.id)
+ events.push({key:[],brief:true,secondary:true,...e})
+}
+for(const [id,title,start,end,code,tip] of [
+ ["super-circuit","Super Circuit","07-15","07-26","cd699d3a0fc399f997c073b7a","ハノイのRPTは6月と7月の二つの記載がある。こちらの大会との間に移動日を取れるかは未確定。"],
+ ["annual-championship","Annual Championship","10-12","10-25","c351f8cc8e29f8d26ed221c57","10月の会期は2度の週末を含む。メインの期間は確認できていない。"]
+])addReference({id:"am-"+id,tour:"Asia Millions",title:"Asia Millions "+title,start,end,city:"vnPending",tip,url:"https://www.globetrottingpoker.com/poker-calendar/asia-millions-"+id+"/",links:[["YET｜開催国と参考会期","https://yet-event.com/en/evenement/asia-millions-"+id+"-2027-"+code]]})
+addReference({id:"ajpc-taiwan",title:"AJPC Samurai Circuit Taiwan",tour:"AJPC",city:"apa",start:"05-26",end:"05-30",url:"https://asiapokerhub.com/tw/tours/ajpc/ajpc-samurai-circuit-taiwan-2027",tip:"水曜から日曜までの5日間。会場もAsiaPokerHub掲載の参考情報。主催者の個別案内が出たら、施設とフロアを再確認したい。",links:[["AJPC｜主催者の発表一覧","https://samurai.ajpc.jp/"]]})
+const infinityNews="https://www.thehendonmob.com/infinity-poker-announces-incheon-2027-festival-with-krw-800m-in-guarantees/"
+addReference({id:"infinity-manila-dec",title:"Infinity Poker Manila · 12月候補",tour:"Infinity Poker",city:"mnlTba",start:"12-03",end:"12-12",url:infinityNews,hold:"The Hendon Mobの発表記事には12月回がありますが、主催者の現行一覧に掲載されているマニラ大会は8月のみです。",tip:"開催の有無・会場・メインの日程は確認中。12月の航空券や宿の手配は続報を待ちたい。",links:[["Infinity Poker｜現行の開催一覧","https://infinitypoker.co/"]]})
+venues.mnlTba[3]="会場名・住所は未確認。マニラ首都圏でも宿を探す地区は会場ごとに変わる。"
+Object.assign(byId("infinity-manila"),{url:"https://infinitypoker.co/editions/philippines",title:"Infinity Poker Manila · 8月"})
+for(const [id,n,period] of [["metro-may",73137,"3月17日〜5月23日"],["metro-jul",73141,"7月7〜12日"]]){
+ const e=byId(id)
+ e.hold="会場の年間予定表に掲載がなく、The Hendon Mobのメイン欄は"+period+"。大会の開始日より早く、会期と整合しません。"
+ e.url="https://pokerdb.thehendonmob.com/festival.php?a=r&n="+n
+ e.tip="表示した日付は大会ページの会期欄に基づく参考情報。メインの旅程計算と予定の保存は見合わせている。"
+}
+Object.assign(byId("dream-malaysia"),{secondary:false,url:refs.pd,links:[["SoMuchPoker｜施設名の参考情報",refs.pd28]],tip:"1月21日から2月1日までの会期とゲンティン開催は主催者発表。施設名は参考情報。2月1日（月）も会期に含まれるため、最終日まで滞在する旅程例は2日発。"})
+byId("kpc").links.push(["KPC｜1月2日〜13日の主催者告知","https://www.kpclive.com/ja-JP/news/26"])
+byId("amc-hanoi").links.push(["Gemmy｜1月の記載",gem])
+byId("aspt-korea").tip="メインは1月28日・29日が各12時開始（受付終了17:50）、30日が11時（同16:50）と17時（同20:10）。31日11時から決勝。APT済州と全会期が重なるため、到着空港は仁川（ICN）か確認を。"
+byId("incheon").tip="メインは8月15〜21日。17日18時開始のDに前泊し、決勝翌日に出る場合は16日から22日まで6泊。17日深夜に空港へ着く旅程では、入国と移動を済ませて18日0時30分の受付終了に間に合うとは限らない。"
+events.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))
+const icnGuide=cities.icn
+icnGuide.route=[
+ ["T1から宿へ","パラダイスシティは1階3Cから毎時10・30・50分、5:10始発、23:10最終。ベストウェスタンは14番出口から道路を渡って右、1階14Cから6:10〜22:10の毎時10分。"],
+ ["T2から宿へ","パラダイスシティは1階4Aから5:30〜23:30の毎時30分。ベストウェスタンは1階8Aから6:00〜22:30。時間帯で間隔が変わる。"],
+ ["最終便のあと","仁川方面の一般タクシーはT1が5C・6C・6Dの一般車列で行き先を確認。T2は5Dへ。仁川の一般車は22〜23時と2〜4時が20％増、23時〜翌2時は40％増。ホテルの予約画面で施設名を見せ、深夜到着を宿に伝えておこう。"],
+ icnGuide.route[2]]
+icnGuide.hotels[1][1]="空港から宿へ直行するなら"
+icnGuide.hotels[1][2]="空港の両ターミナルから専用車がある。ホテル案内の乗車時間はT1から約5分、T2から約15分。会場との移動は別途必要。宿から空港への始発はT1行き6:00、T2行き5:30。"
+icnGuide.sources=[["パラダイスシティ｜運行表","https://www.p-city.com/front/contents/pcity/location?M1=PAR&M2=LOC&language=JA"],["ベストウェスタン｜両ターミナルの時刻表","https://www.airporthotel.co.kr/ja/bus_schedule"],["仁川空港｜タクシー乗り場・深夜割増","https://www.airport.kr/ap_ja/1899/subview.do"]]
+byId("aspt-korea").links=[["Peach｜東京・仁川の運航案内","https://www.flypeach.com/lm/st/route/gokorea"],["Peach｜仁川空港のターミナル","https://www.flypeach.com/lm/ai/airports/airportguide_international/icn"]]
+const icnJan=`<div class="plan"><h3>1月30日（土）の朝に着くなら</h3><p>金曜夜に羽田へ。Peachの毎日運航のMM809は土曜1:55発、仁川T1に同日4:40着。11時のCまで6時間20分。3C発の会場行き始発までは30分しかないので、入国後に次のバスを確認しよう。</p><p>2月1日（月）退室なら30日から2泊。到着直後の入室を確保するため前夜から押さえる場合は3泊で、翌朝の到着をホテルに伝える。1日22:50発のMM808は羽田に2日（火）0:55着。帰宅手段も先に決めておきたい。</p><p class="note">2027年1〜2月の旅程例。夏のAPTには適用しません。運航変更、空席、早朝入室は別途確認してください。</p></div>`
+const sequence=(from,to,gap)=>Array.from({length:(to-from)/gap+1},(_,i)=>from+i*gap)
+const buses={
+ 1:[["パラダイスシティ","3C",sequence(310,1390,20)],["ベストウェスタン","14C",sequence(370,1330,60)]],
+ 2:[["パラダイスシティ","4A",sequence(330,1410,60)],["ベストウェスタン","8A",[360,450,540,630,720,810,900,990,1080,1140,1200,1260,1350]]]
+}
+const hhmm=n=>[Math.floor(n/60),n%60].map(v=>String(v).padStart(2,"0")).join(":")
+function busResult(t,s){
+ if(!buses[t]||!/^([01]\d|2[0-3]):[0-5]\d$/.test(s))return "乗り場に着く時刻を入力してください。"
+ const [h,m]=s.split(":").map(Number),now=h*60+m
+ return buses[t].map(([hotel,stop,times])=>{
+ const next=times.find(x=>x>now)
+ return `<div><b>${hotel}</b><br>1階 ${stop}　${next?`${hhmm(next)} 発まで ${next-now}分`:`本日終了・翌朝 ${hhmm(times[0])} 始発`}</div>`
+ }).join("")
+}
+const busWidget=`<div class="plan transit"><h3>次のシャトルは何時？</h3><p>入国と荷物の受け取りを終えて、乗り場に着く時刻を選んでください。</p><label>到着ターミナル<select id="busT"><option value="1">T1</option><option value="2">T2</option></select></label><label>乗り場到着（韓国時間）<input id="busTime" type="time" value="22:40"></label><div id="busResult" aria-live="polite">${busResult(1,"22:40")}</div><p class="note">入力時刻より後の発車を表示。同時刻発は除外します。2026年12月23日確認の時刻表で、運行状況や空席は反映されません。</p></div>`
+function wireBus(){
+ const terminal=$("#busT"),time=$("#busTime")
+ terminal.onchange=time.oninput=()=>{$("#busResult").innerHTML=busResult(terminal.value,time.value)}
+}
+byId("megastack").keyDay=19
+byId("infinity-incheon").keyDay=19
+
+const firstHalf="https://somuchpoker.com/news/pokerstars-live-manila-first-half-2027-schedule"
+const otherHalf="https://empirepokeronline.com/news/pokerstars-live-manila-2027-schedule-appt-stops/"
+const halfLinks=[["Empire Poker News｜上半期の報道",otherHalf],["PokerStars Live｜主催者の大会一覧",refs.mnl]]
+cities.krPending={name:"都市確認中",venue:"会場確認中",country:"韓国",en:"Korea"}
+venues.krPending=["韓国","都市確認中","会場確認中","大会個別の公式ページは2026年9月の案内。2027年の会場・到着空港は確認中。"]
+addReference({id:"manila-special",tour:"PokerStars Live",title:"PokerStars LIVE Manila Special",city:"mnl",start:"03-29",end:"04-04",url:firstHalf,links:halfLinks,tip:"3月29日（月）から4月4日（日）まで。会場も報道に基づく参考情報。4月1〜4日は韓国のAPPTと重なる。メインの日程が出るまでは、週末だけで足りるか判断できない。"})
+addReference({id:"appt-korea",tour:"APPT",title:"APPT Korea",city:"krPending",start:"04-01",end:"04-12",url:firstHalf,links:[...halfLinks,["APPT Korea｜個別ページ（確認時は前年版）","https://www.pokerstarslive.com/appt/korea/"]],tip:"4月1日（木）から12日（月）までとの報道。8月のAPT仁川とは別のシリーズ。前年の渡航先をもとに航空券を手配しないよう注意したい。"})
+addReference({id:"appt-manila",tour:"APPT",title:"APPT Manila",city:"mnlTba",start:"07-26",end:"08-09",url:firstHalf,links:[...halfLinks,["Super Series 25｜特典期間の記載",mss.pdf],["Megastack 26｜特典期間の記載",mega.pdf+"#page=10"],["APPT Manila｜個別ページ（確認時は前年版）","https://www.pokerstarslive.com/appt/manila/"]],hold:"報道は7月26日〜8月9日。別大会の公式資料にある特典期間は7月27日〜8月9日と7月28日〜8月10日です。",tip:"特典の期間と大会の会期は異なる可能性がある。日別の一覧には報道の期間のみを仮表示。メインの初日と決勝は未確認。"})
+Object.assign(byId("okada-millions"),{secondary:true,alt:["04-02","05-09",firstHalf],links:[["Empire Poker News｜4月2日開始の報道",otherHalf],["SoMuchPoker｜大会欄では4月26日開始","https://somuchpoker.com/events-calendar/pslive/2027/okada-manila-millions-2027"]],tip:"主催者の一覧では4月26日（月）から。上半期を紹介する記事は4月2日（金）からとしており、24日の差がある。どちらも終了日は5月9日（日）。ゴールデンウィーク中のメイン開催は確認できていない。"})
+const watchManila=()=>{
+ if(verified||withKey||day||(country&&country!=="フィリピン")||(tour&&!["PokerStars Live","APPT"].includes(tour))||(month&&![9,10].includes(+month))||!query.toLowerCase().trim().split(/\s+/).every(w=>"appt manila championship pokerstars live マニラ フィリピン".includes(w)))return ""
+ return `<aside class="plan"><h3>APPT Manila Championship　会期発表待ち</h3><p>9月28日〜10月11日は別大会の特典に記された期間です。大会数や日別の件数、予定出力には含めていません。</p>${ext(mss.pdf,"Manila Super Series 25｜#32の注記")}${ext(refs.mnl,"APPT｜大会一覧")}</aside>`
+}
+addReference({id:"pps-season6",tour:"PPS",title:"Paradise City Poker Series · Season 6",city:"icn",start:"03-18",end:"03-22",url:"https://light-three.com/korea-poker-event/",tip:"木曜から月曜までの5日間。3月14日に同じ会場で閉幕するInfinityとは別大会で、間に15〜17日の3日間がある。種目別日程は未確認。",links:[["PPS｜大会サイト","https://mpj-portal.jp/pps/"],["PPS｜告知へのリンク（直接照合待ち）","https://x.com/PPokerSeries/status/2123718005280674038"]]})
+for(const id of "wpt-taiwan wpt-august wpt-cambodia supercup gop-taipei tmt21 rdpt triton-shr triton-one jeju championship dream-taiwan ajpc-02 ajpc-04 ajpc-08 ajpc-12".split(" "))checked23.add(id)
+byId("dream-taiwan").links=[["Poker Calendar Asia｜会期と会場","https://pokercalendar.asia/en/pokertournaments/poker-dream-29-taiwan-2027/"],["Poker Dream｜大会一覧",refs.pd]]
+byId("rdpt").secondary=false
+byId("rdpt").key.push(["Baby Dragon","02-28","03-02"],["The Dragon’s Mystery Bounty","03-02","03-03"],["Red Dragon Mini Main Event","03-06","03-07"])
+byId("tmt21").key.push(["#62 Mini Main Event","01-21","01-24"])
+events.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))
+
+byId("aspt-korea").links.push(["Peach｜羽田到着は翌日（韓国語）","https://www.flypeach.com/kr/lm/st/route/new_icn_nrt"])
+byId("dream-taiwan").url="https://pokercalendar.asia/en/pokertournaments/poker-dream-29-taiwan-2027/"
+byId("dream-taiwan").links[0]=["SoMuchPoker｜大会一覧",refs.pd29]
+
+const venueTrips={
+ mnl:[
+  ["Okada Manila｜空港別の所要時間と料金","https://okadamanila.com/ja/getting-here/"],
+  ["Okada Manila｜宿泊プランの標準入退室時刻","https://okadamanila.com/deals/express-upgrade"],
+  ["Hilton Manila｜第3ターミナルとの接続","https://www.hilton.com/en/hotels/mnlphhi-hilton-manila-newport-world-resorts/hotel-location/"],
+  ["Hilton Manila｜入退室・送迎条件","https://www.hilton.com/en/hotels/mnlphhi-hilton-manila-newport-world-resorts/hotel-info/"]
+ ],
+ pas:[
+  ["Metro Card Club｜会場の所在地","https://metrocardclub.com/contact-us/"],
+  ["IHG｜Holiday Inn & Suites Manila Galleria のアクセス","https://www.ihg.com/holidayinn/hotels/us/en/pasig-city/mnlgl/hoteldetail/directions"]
+ ]
+}
+const springJAL=[["JAL｜冬ダイヤ（3月27日まで）",jalWinter],["JAL｜マニラ空港のターミナル","https://www.jal.co.jp/jp/ja/inter/airport/mnl/info/index.html"]]
+mega.links=[...(mega.links||[]),...springJAL]
+mega.keyDay=23
+mega.tip="メインは3月4日（木）から。4日の正午は #56 Mystery Bounty の決勝とメインAが同時に始まる。メイン決勝は7日（日）11時開始で、終了時刻は決まっていない。"
+for(const [id,no,start] of [["metro-jan",73133,"14:00"],["metro-mar",73135,"14:00"],["metro-apr",73139,"15:00"]]){
+ const e=byId(id)
+ e.key=[["メイン（参考）",e.start,e.end]]
+ e.keySource="https://pokerdb.thehendonmob.com/festival.php?a=r&n="+no
+ e.keyDay=23
+ e.links=[["The Hendon Mob｜メインの参考期間",e.keySource]]
+ e.tip+=" The Hendon Mobのメイン欄には"+start+"の記載がある。各日の開始時刻と受付締切は会場の進行表で確認したい。"
+}
+byId("metro-jun").links.push(["The Hendon Mob｜6月の種目欄","https://pokerdb.thehendonmob.com/festival.php?a=r&n=73129"])
+byId("supercup").keySource=byId("supercup").links[0][1]
+cpm5.key.push(["CPM Kick-Off","01-03","01-05"],["CPM Championship","01-05","01-07"],["Super Star Challenge","01-08","01-09"],["CPM Poker Master","01-12","01-14"])
+cpm5.tip+=" 12日はメイン最終日とCPM Poker Masterの初日が重なる。後者の最終日まで滞在するなら、13日の帰国便では早い。"
+byId("manila-special").tip="3月29日（月）〜4月4日（日）は専門媒体が報じた期間。28日着・4月5日発なら8泊の旅程例になる。会場も報道段階で、メインの開催日は未確認。"
+byId("okada-millions").tip+=" 両資料で一致するのは終了日。5月9日まで滞在するなら、帰国は10日以降を目安に。"
+const routesFor=e=>venueTrips[e.city]||[]
+const tripLabels=[["A","03-04","12:00","19:10"],["B","03-05","12:00","19:10"],["C","03-06","12:00","19:10"],["D","03-06","19:00","23:40"]]
+function megaPlan(group,flight){
+ const [letter,d,h,cut]=tripLabels[group],checkin=add(d,flight==="nrt"?-1:0)
+ const nights=Math.round((full("03-08")-full(checkin))/86400000)
+ const route=flight==="nrt"?`${fmt(checkin)} 成田18:00発のJL745で同日22:05着。午前0時を過ぎる場合も部屋を保持できるよう、宿に連絡しておく。`:`${fmt(add(d,-1))}夜に羽田へ。日付が変わった${fmt(d)}1:45発のJL077で同日5:45着。早朝の入室は含めず、荷物を預けられるか確認しておく。`
+ return `<div class="result">${mm(checkin)} 入室予定日 → 3/8 退室　<b>${nights}泊</b></div><p>${route}</p><p><b>${letter}　${fmt(d)} ${h} 開始</b><br>受付終了予定 ${cut}。時刻はすべて現地時間。</p>`
+}
+function wireMega(){
+ const group=$("#megaGroup"),flight=$("#megaAir")
+ group.onchange=flight.onchange=()=>{$("#megaStay").innerHTML=megaPlan(+group.value,flight.value)}
+}
+const manilaPlan=()=>`<div class="plan transit"><div class="kicker">Manila　／　March 2027</div><h3>何日の夜から部屋が要る？</h3>
+<label>メインの初日<select id="megaGroup">${tripLabels.map(([n,d,h],i)=>`<option value="${i}" ${i===2?"selected":""}>${n}　${fmt(d)} ${h}</option>`).join("")}</select></label>
+<label>東京発の便<select id="megaAir"><option value="nrt">成田発・前日の夜に到着</option><option value="hnd">羽田発・当日の早朝に到着</option></select></label>
+<div aria-live="polite" id="megaStay">${megaPlan(2,"nrt")}</div><p class="note">3月7日の決勝翌日までの宿泊例。早朝から部屋を確保するため前夜分を取る場合は1泊追加。空席・空室は未確認。</p></div>
+<h3>土曜の成田発は、到着から締切まで95分</h3><p>3月6日（土）のJL745は22:05着。Dは19時に始まり、23:40の受付終了まで空港到着時点で95分。入国、荷物の受け取り、配車待ち、道路移動、館内の受付までがこの時間に収まる保証はない。開始から会場にいるなら前日入りか羽田の深夜便を選びたい。</p>
+<p class="note">往復の掲載4便は3月27日までのJALの冬ダイヤで毎日運航予定。マニラでは第3ターミナルを利用する。</p>`
+const movingDay=()=>`<aside class="plan"><div class="kicker">March 7 — 8</div><h3>日曜はオカダ、月曜はパシグ</h3><p>3月7日（日）にオカダで決勝まで過ごすなら、ホテルは8日朝まで確保しておく案がある。月曜の移動は、荷物を先に預けられる宿を選びたい。<b>パシグのメインは参考情報で14時開始。Holiday Inn & Suites Manila Galleria の標準入室は15時。</b> 14時開始なら、入室を待つと間に合わない。</p><p>7日夜に移るなら、パシグの宿は7日から。深夜到着に対応できるか確認しておこう。</p>${ext(byId("metro-mar").keySource,"The Hendon Mob｜3月のメイン（参考）")}${ext(venueTrips.pas[1][1],"IHG｜入室時刻")}</aside>`
+const manilaStay=e=>{
+ if(e.city!=="mnl"&&e.city!=="pas")return ""
+ const isPas=e.city==="pas"
+ return `<section class="block"><div class="kicker">Where to stay　／　Metro Manila</div><h2>${isPas?"パシグに泊まるなら":"最初の夜をどこで過ごすか"}</h2>
+ ${isPas?`<h3>会場に通う日の拠点</h3><p>Holiday Inn & Suites Manila Galleria はオルティガス地区の One Asian Development Bank Avenue にある。会場のMetrowalkとは別の建物。標準入室15時、退室正午。ホテルの案内では空港・近隣へのシャトルはない。車を手配する際は行き先を「Metro Card Club, Metrowalk, Pasig City」と伝えよう。</p>`:`<h3>会場に通うなら、オカダマニラ</h3><p>夜の部屋までの移動を館内で済ませられる。公式の宿泊プラン例では標準入室は15時、退室は正午。早朝の入室や延長はプランごとに料金と可否を確かめたい。</p>
+ <h3>第3ターミナルを優先するなら、ヒルトン</h3><p>Hilton Manila Newport World Resorts はT3と接続。標準入室は15時、退室は正午で、ホテルの空港シャトルはない。早朝便の前夜には便利だが、オカダへの移動が別途必要。深夜の連絡通路の利用可否は事前に確認を。</p>
+ <h3>T3からパールロビーまで</h3><p>オカダの目安ではGrabCarが片道250〜300ペソ、タクシーが約250ペソ。好条件で15〜30分の乗車時間に、入国、待ち時間、館内移動は含まれない。ホテル間の運賃には使えない。</p>`}
+ ${["megastack","metro-mar"].includes(e.id)?movingDay():""}
+ ${["manila-special","okada-millions","metro-apr"].includes(e.id)?'<p class="notice">3月28日以降は、3月27日までのJAL冬ダイヤをそのまま使えません。往路と復路の両方を搭乗日で確認してください。</p>':""}
+ <p class="note">施設情報は2026年12月23日確認。宿泊料金・空室・荷物預かりは未確認。</p>
+ ${routesFor(e).slice(1).map(([t,u])=>ext(u,t)).join("")}
+ <h3>大会別に見る</h3>${["megastack","metro-mar","manila-special","metro-apr","okada-millions"].filter(id=>id!==e.id).map(byId).map(x=>`<a class="source" href="#${x.id}">${blocked(x)?"要確認":(x.secondary?"参考　":"")+span(x.start,x.end)}　${x.title} ${arr}</a>`).join("")}</section>`
+}
+for(const [season,start,end,tip] of [
+ [6,"04-15","04-26","木曜から翌々週の月曜まで。最初の週末は4月17・18日、次は24・25日。どちらにメインがあるかは未確認です。"],
+ [7,"06-17","06-28","6月19・20日と26・27日の二つの週末を含みます。最終日は月曜。日曜に帰る場合は最終日まで残れません。"],
+ [8,"10-16","10-26","最初の土曜が会期初日、最後の火曜が最終日です。最後まで滞在する旅程なら、週明けの25日と26日も予定に含めます。"]
+]){
+ const nights=(fullDay(end)-fullDay(start))/86400000+2
+ addReference({id:"cpm"+season,city:"cpm",tour:"CPM",title:"Center-P Poker Master Season "+season,start,end,url:"https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-"+season,tip:tip+" 全会期の前日に着いて最終日の翌日に出る例で"+nights+"泊。主催者の種目表を確認するまでは、必要な宿泊数は決まりません。"})
+}
+function fullDay(d){return Date.parse("2027-"+d+"T00:00:00Z")}
+events.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))
+venues.cpm[3]="建物の住所は27 Lê Văn Lương。専門媒体はクラブの所在地を5階とし、大会記事では5・6階を案内しています。受付階は当日の会場案内で確認してください。"
+const hanoiTrip=e=>cities[e.city].name!=="ハノイ"?"":`<section class="tripback"><div class="kicker">Hanoi　／　Arrival</div><h2>空港から宿へ、番地を先に控える</h2>
+<p>ハノイの到着空港はノイバイ（HAN）。JAL国際線は第2ターミナルです。配車の行き先には宿の名前と番地を入れ、下の会場住所は翌日の移動用に別に控えます。</p>
+<p><b>${cities[e.city].venue}</b><br>${({cpm:"27 Lê Văn Lương",glp:"146 Giảng Võ",qph:"R6, Royal City, 72A Nguyễn Trãi",rph:"195 Khâm Thiên"})[e.city]}</p>
+${["qph","rph"].includes(e.city)?"<p>Royal Poker Clubと、QuadsがあるRoyal Cityは別の場所です。ホテルからの距離は通りの名前まで入れて比べてください。</p>":""}
+${e.end<="03-27"?`<h3>成田を夕方に出る場合</h3><p>JL751は成田18:00発、ハノイ同日22:25着。入国や道路の混雑で日付をまたぐ場合、到着便の日付で部屋を取り、遅くなることを宿に伝えておきます。帰りのJL752は23:55発、成田到着は翌朝6:40です。</p>${e.id==="glpc7"?"<p>仮に2月12日（金）着、24日（水）発の12泊なら、成田に戻るのは25日（木）の朝です。24日の日中に荷物を置けるか、宿に確認を。</p>":""}<p class="note">両便とも2027年3月27日まで毎日運航予定。時刻は現地時間。</p>${ext(jalWinter,"JAL｜冬ダイヤ")}`:`<p>3月28日以降の便は冬ダイヤの対象外です。特に夜発の便は、航空券に表示される日本到着日まで確認してください。</p>`}
+${ext("https://www.jal.co.jp/jp/ja/inter/airport/han/info/index.html","JAL｜ハノイ空港の案内")}<p class="note">2026年12月23日確認。会場の所在地は上記の施設案内または専門媒体を参照。運賃と空室は未確認。</p></section>`
+
 let month="",country="",tour="",query="",verified=false,withKey=false,day="",expanded=false
 const mm=s=>s.split("-").map(Number).join("/")
 const span=(a,b)=>mm(a)+" – "+mm(b)
 const names=e=>e.key.map(([t,a,b])=>`${t} ${span(a,b)}`).join("　")
 function rows(list){
- return list.map(e=>`<div class="row"><a class="listing" href="#${e.id}"><div class="term">${listingDate(e)}</div><div class="place">${cities[e.city].name}<small>${cities[e.city].country}</small></div><div class="ename"><strong>${e.title}</strong><small>${e.alt?"会期の候補を比較":names(e)||"全会期のみ"}</small></div><div class="venue">${cities[e.city].venue}<small>${e.alt?"要確認":e.secondary?"参考情報":e.main?"旅程計算あり":"公式日程"}</small></div>${arr}</a>${save(e)}</div>`).join("")||`<p class="empty">保存した大会はまだありません。大会名の横のしおりを押すと、ここに残せます。</p><a class="action" href="#calendar">大会を探す ${arr}</a>`
+ return list.map(e=>`<div class="row"><a class="listing" href="#${e.id}"><div class="term">${listingDate(e)}</div><div class="place">${cities[e.city].name}<small>${cities[e.city].country}</small></div><div class="ename"><strong>${e.title}</strong><small>${e.alt?(names(e)?"参考　"+names(e):"出典ごとの会期を確認"):names(e)||"全会期のみ"}</small></div><div class="venue">${cities[e.city].venue}<small>${blocked(e)?"要確認":e.secondary?"参考情報":e.main||e.id==="megastack"?"旅程計算あり":e.keySource?"会期公式・種目参考":"公式日程"}</small></div>${arr}</a>${save(e)}</div>`).join("")||`<p class="empty">保存した大会はまだありません。大会名の横のしおりを押すと、ここに残せます。</p><a class="action" href="#calendar">大会を探す ${arr}</a>`
+}
+function visibleDates(e){
+ const c=cities[e.city]
+ const general=[e.title,e.tour,tags[e.city]||"",e.id==="metro-ppt"?"PPT":"",c.country,c.name,c.venue,c.en,e.id].join(" ").toLowerCase()
+ const words=query.toLowerCase().trim().split(/\s+/).filter(w=>!general.includes(w))
+ if(!withKey&&!words.length)return candidates(e)
+ if(verified&&e.keySource)return []
+ return e.key.filter(([n])=>words.every(w=>n.toLowerCase().includes(w))).map(([,a,b])=>[a,b])
 }
 function filtered(){
- return events.filter(e=>{
- const c=cities[e.city]
- return (!country||country===c.country)&&(!tour||tour===e.tour)&&(!verified||!e.secondary)&&(!withKey||e.key.length)&&candidates(e).some(([a,b])=>(!month||(+a.slice(0,2)<=+month&&+b.slice(0,2)>=+month))&&(!day||(a<=day&&b>=day)))&&query.toLowerCase().trim().split(/\s+/).every(w=>[e.title,e.tour,tags[e.city]||"",e.id==="metro-ppt"?"PPT":"",c.country,c.name,c.venue,c.en,e.id,e.id==="rdpt"?"RDPT":""].join(" ").toLowerCase().includes(w))
- })
+ return events.filter(e=>(!country||country===cities[e.city].country)&&(!tour||tour===e.tour)&&(!verified||(!e.secondary&&!blocked(e)))&&visibleDates(e).some(([a,b])=>(!month||(+a.slice(0,2)<=+month&&+b.slice(0,2)>=+month))&&(!day||(a<=day&&b>=day))))
 }
 const countryNames={vietnam:"ベトナム",philippines:"フィリピン",korea:"韓国",taiwan:"台湾",cambodia:"カンボジア",malaysia:"マレーシア",srilanka:"スリランカ"}
 const countryId=()=>Object.keys(countryNames).find(k=>countryNames[k]===country)
 const calLink=()=>"#calendar"+(countryId()?"/"+countryId():"")
 const candidates=e=>[[e.start,e.end,e.url],...(e.alt?[e.alt]:[])]
 const regionShortcuts=()=>`<div class="countries" aria-label="国別カレンダー">${Object.entries(countryNames).map(([id,c])=>`<a href="#calendar/${id}" ${country===c?'aria-current="page"':''}>${c}<small>${events.filter(e=>cities[e.city].country===c).length}</small></a>`).join("")}</div>`
-const altInfo=e=>`<p class="notice">情報源によって会期が異なります。両方の候補を表示し、端末のカレンダーへの書き出しは見合わせています。</p>`+candidates(e).map(([a,b,u])=>ext(u,fmt(a)+"〜"+fmt(b)+"　"+new URL(u).hostname.replace(/^www\./,""))).join("")
+const altInfo=e=>`<p class="notice">情報源によって会期が異なります。両方の記載を表示し、端末のカレンダーへの書き出しは見合わせています。</p>`+candidates(e).map(([a,b,u])=>ext(u,fmt(a)+"〜"+fmt(b)+"　"+new URL(u).hostname.replace(/^www\./,""))).join("")
 const tags={cpm:"Hanoi CPM Center-P センターポイント",qph:"Hanoi Quads Poker Championship クアッズ",rph:"Hanoi Royal Poker Tour ロイヤル",glp:"Hanoi GLPC グランドロイヤル",pas:"Manila Pasig マニラ パシッグ オルティガス Metro Card Club メトロ MMS",mnl:"Manila オカダ",mnlTba:"Manila",glad:"Jeju チェジュ"}
 function listingDate(e){
- if(e.alt)return `<span class="pending">日程要確認</span><small>${candidates(e).map(([a,b])=>span(a,b)).join(" ／ ")}</small>`
+ if(blocked(e))return `<span class="pending">日程要確認</span><small>${candidates(e).map(([a,b])=>span(a,b)).join(" ／ ")}</small>`
  return `<time>${e.start.replace("-", ".")} – ${e.end.replace("-", ".")}</time><small>${fmt(e.start).split("（")[1][0]}曜から${(full(e.end)-full(e.start))/86400000+1}日間</small>`
 }
 function results(home,only=false){
- const list=only?events.filter(e=>saved.has(e.id)):filtered()
+ const list=only?events.filter(e=>saved.has(e.id)):monthItems()
  if(only)return rows(list)
- const known=list.filter(e=>!e.alt),uncertain=list.filter(e=>e.alt)
- const len=known.length,short=home&&!expanded&&len>5,official=known.filter(e=>!e.secondary).length
- return `<div class="stats"><div>2027年${month?+month+"月":""}${day?+day.slice(-2)+"日":""}　<b>${list.length}</b>件 <span class="detailstats">公式 ${official}　参考 ${len-official}　日程要確認 ${uncertain.length}</span></div><button data-clear>条件をクリア</button></div>`+(len?rows(short?known.slice(0,5):known):list.length?"":`<div class="empty">条件に合う掲載大会がありません。<br>日程の発表前や、編集部で確認中の大会もあります。</div>`)+(short?`<button class="action more" data-more>残りの${list.length-5}件を表示 ＋</button>`:uncertain.length?`<h3 class="waitlist">日程の確認が必要な大会</h3><p class="note">出典によって会期に違いがあります。各大会に2つの候補を併記しています。詳細ページから情報源をご確認ください。</p>${rows(uncertain)}`:"")
+ const known=list.filter(e=>!blocked(e)),uncertain=list.filter(blocked)
+ const selectedMonth=viewMode==="month"?activeMonth():+month
+ const len=known.length,short=home&&!expanded&&len>5&&!day,official=known.filter(e=>!e.secondary).length
+ return `<div class="stats"><div>2027年${selectedMonth?selectedMonth+"月":""}${day?+day.slice(-2)+"日":""}　<b>${list.length}</b>件 <span class="detailstats">公式 ${official}　参考 ${len-official}　日程要確認 ${uncertain.length}</span></div><button data-clear>条件をクリア</button></div>`+(len?rows(short?known.slice(0,5):known):list.length?"":`<div class="empty">条件に合う掲載大会がありません。<br>日程の発表前や、編集部で確認中の大会もあります。</div>`)+(short?`<button class="action more" data-more>残りの${list.length-5}件を表示 ＋</button>`:uncertain.length?`<h3 class="waitlist">日程の確認が必要な大会</h3><p class="note">会期の不一致や種目日程との矛盾、開催の再確認が必要な大会です。予定の書き出しは保留しています。</p>${rows(uncertain)}`:"")+(home||viewMode==="month"&&![9,10].includes(selectedMonth)?"":watchManila())
 }
 const options=(l,v)=>[...new Set(l)].map(x=>`<option ${x===v?"selected":""}>${x}</option>`).join("")
+let viewMode="month"
+const pad2=n=>String(n).padStart(2,"0")
+const inRange=(e,d)=>visibleDates(e).some(([a,b])=>a<=d&&d<=b)
+function activeMonth(){
+ if(month)return +month
+ const first=filtered().flatMap(e=>visibleDates(e).map(x=>x[0])).sort()[0]
+ return first?Number(first.slice(0,2)):1
+}
+function monthItems(){
+ if(viewMode==="list")return filtered()
+ const m=activeMonth()
+ return filtered().filter(e=>visibleDates(e).some(([a,b])=>+a.slice(0,2)<=m&&+b.slice(0,2)>=m))
+}
+function weekBands(days,data){
+ const segments=[]
+ for(const e of data){
+  let last
+  days.forEach((date,i)=>{
+   if(!date||!inRange(e,date))return
+   if(last&&last.right===i-1)last.right=i
+   else {last={e,left:i,right:i};segments.push(last)}
+  })
+ }
+ segments.sort((a,b)=>a.left-b.left||b.right-a.right||Number(blocked(a.e))-Number(blocked(b.e)))
+ const ends=[]
+ for(const s of segments){
+  let slot=ends.findIndex(n=>n<s.left)
+  if(slot<0)slot=ends.length
+  s.lane=slot
+  ends[slot]=s.right
+ }
+ return {segments,lanes:ends.length}
+}
+function barHTML(s,days){
+ const {e,left,right,lane}=s,c=cities[e.city]
+ const pending=blocked(e),ref=e.secondary||(e.keySource&&(withKey||query.trim()&&visibleDates(e)[0].length===2))
+ const kind=pending?"review":ref?"ref":"primary"
+ const status=pending?"日程要確認":ref?"参考":"公式"
+ const label=`${status}　${e.title} ／ ${c.name}　${visibleDates(e).map(([a,b])=>span(a,b)).join("・")}`
+ const prior=left===0&&days[left]!=="01-01"&&inRange(e,add(days[left],-1))
+ const next=right===6&&days[right]!=="12-31"&&inRange(e,add(days[right],1))
+ const tourName=({"manila-super":"MSS","megastack":"Megastack","tmt21":"TMT","metro-jan":"MMS","metro-mar":"MMS","metro-may":"MMS","metro-jul":"MMS","metro-apr":"Metro Summer","okada-millions":"Okada Millions","manila-special":"Manila Special","triton-one":"Triton ONE","triton-shr":"Triton SHR"})[e.id]||e.tour
+ const shortCity=c.name.startsWith("都市")?c.country:c.name
+ return `<a class="festival ${kind}${prior?" prior":""}${next?" next":""}" href="#${e.id}" style="grid-column:${left+1}/${right+2};grid-row:${lane+2}" title="${label}" aria-label="${label}">${pending?"? ":ref?"◇ ":""}<span class="compactLabel">${tourName} · ${shortCity}</span><span class="wideLabel">${shortCity}　${e.title}</span></a>`
+}
 function grid(){
- if(!month)return ""
- const m=String(month).padStart(2,"0"),offset=(full(m+"-01").getUTCDay()+6)%7
- const saveDay=day;day=""
- const data=filtered();day=saveDay
- const days=new Date(Date.UTC(2027,+month,0)).getUTCDate()
- return `<div class="monthgrid">${[..."月火水木金土日"].map(d=>`<span>${d}</span>`).join("")}${'<i></i>'.repeat(offset)}${Array.from({length:days},(_,i)=>{
- const d=m+"-"+String(i+1).padStart(2,"0"),n=data.filter(e=>candidates(e).some(([a,b])=>a<=d&&b>=d)).length
- return `<button data-day="${d}" aria-pressed="${day===d}" aria-label="${fmt(d,false)} 候補含む${n}件">${i+1}<small>${n?n+"件":"—"}</small></button>`}).join("")}</div><p class="note">日付を選ぶと、その日の大会を表示します。件数には日程要確認の候補も含みます。もう一度押すと解除できます。</p>`
+ const board=viewMode==="month",m=board?activeMonth():+month
+ const selector=`<select id="month" aria-label="開催月">${board?"":'<option value="">年間一覧</option>'}${Array.from({length:12},(_,i)=>`<option value="${i+1}" ${m===i+1?"selected":""}>${i+1}月</option>`).join("")}</select>`
+ const controls=`<div class="calbar"><div class="calnav">${board?`<button data-move="-1" aria-label="前の月" ${m===1?"disabled":""}>‹</button>`:""}${selector}${board?`<button data-move="1" aria-label="次の月" ${m===12?"disabled":""}>›</button>`:""}</div><div class="switcher"><button data-view="month" aria-pressed="${board}">月間</button><button data-view="list" aria-pressed="${!board}">一覧</button></div></div>`
+ if(!board)return controls
+ const first=pad2(m)+"-01",offset=(full(first).getUTCDay()+6)%7,total=new Date(Date.UTC(2027,m,0)).getUTCDate()
+ const savedDay=day;day="";const data=monthItems();day=savedDay
+ let weeks=""
+ for(let i=0;i<total+offset;i+=7){
+  const days=Array.from({length:7},(_,j)=>i+j<offset||i+j>=offset+total?"":add(first,i+j-offset))
+  const {segments,lanes}=weekBands(days,data)
+  weeks+=`<div class="calweek" style="--tracks:${Math.max(1,lanes)}">${days.map((d,j)=>{
+   const pos=`grid-column:${j+1};grid-row:1/-1`
+   if(!d)return `<i class="offdate" style="${pos}"></i>`
+   const n=data.filter(e=>inRange(e,d)).length
+   return `<button style="${pos}" data-day="${d}" aria-pressed="${day===d}" aria-label="${fmt(d)} ${n}件"><span>${+d.slice(-2)}</span>${n?`<small>${n}</small>`:""}</button>`
+  }).join("")}${segments.map(s=>barHTML(s,days)).join("")}</div>`
+ }
+ return controls+`<div class="legend"><span>公式</span><span>◇ 参考</span><span>? 日程要確認</span></div><div class="monthboard" aria-label="2027年${m}月の大会"><div class="calheads">${[..."月火水木金土日"].map(x=>`<span>${x}</span>`).join("")}</div>${weeks}</div><div class="calfoot"><span>日付で当日の一覧、帯で大会の詳細を表示。数字は候補を含む大会数です。</span>${day?'<button data-resetday>月全体に戻す</button>':""}</div>`
+}
+function wireMonth(){
+ $("#month").onchange=e=>{month=e.target.value;day="";refresh()}
 }
 function calendar(only=false,home=false){
  const h=home?"h2":"h1"
- return `<section class="section ${home?"homecal":""}"><div class="head"><${h}>${only?'保存した大会':'大会カレンダー'}<small>2027</small></${h}>${only?'':home?`<a href="#calendar" class="action">全${events.length}件を探す ${arr}</a>`:`<div class="muted">アジア ${new Set(events.map(e=>cities[e.city].country)).size}か国・地域　／　${new Set(events.map(e=>e.tour)).size}シリーズ</div>`}</div>
- ${only?'':`${regionShortcuts()}<div class="filters">
- <select aria-label="開催月" id="month"><option value="">すべての月</option>${Array.from({length:12},(_,i)=>`<option value="${i+1}" ${+month===i+1?"selected":""}>${i+1}月</option>`).join("")}</select>
+ return `<section class="section ${home?"homecal":""}"><div class="head"><${h}>${only?'保存した大会':'大会カレンダー'}<small>2027</small></${h}>${only?'':home?`<a href="#calendar" class="action">大会を探す ${arr}</a>`:`<div class="muted">アジア ${new Set(events.map(e=>cities[e.city].country)).size}か国・地域　／　${new Set(events.map(e=>e.tour)).size}シリーズ</div>`}</div>
+ ${only?'':`<details class="refine" ${country||query||tour||withKey||verified?"open":""}><summary>国・地域や大会名で絞り込む</summary>${regionShortcuts()}<div class="filters">
  <select aria-label="国・地域" id="country"><option value="">国・地域</option>${options(events.map(e=>cities[e.city].country),country)}</select>
  <select aria-label="シリーズ" id="tour"><option value="">全シリーズ</option>${options(events.map(e=>e.tour).sort(),tour)}</select>
- <input type="search" id="query" aria-label="大会名・都市・会場" placeholder="大会名・都市・会場で検索">
- </div><div class="flags"><label><input type="checkbox" id="verified" ${verified?"checked":""}>公式日程のみ</label><label><input type="checkbox" id="withKey" ${withKey?"checked":""}>主要種目の日付あり</label><span class="note">月を選ぶと日別に探せます</span></div>
- <div id="grid">${grid()}</div>`}
- <div id="rows" aria-live="polite">${results(home,only)}</div><p class="note" style="margin-top:18px">${only?'保存先はこのブラウザです。':'会期は現地日付。月をまたぐ大会は両月に表示します。「参考情報」は主催者との照合が必要な日程です。掲載内容は2026年12月18日時点。'}</p></section>`
+ <input type="search" id="query" aria-label="大会・種目・都市・会場" placeholder="大会・種目・都市・会場で検索">
+ </div><div class="flags"><label><input type="checkbox" id="verified" ${verified?"checked":""}>公式日程のみ</label><label><input type="checkbox" id="withKey" ${withKey?"checked":""}>主要種目の開催日で絞る</label><span class="note">一覧の日付欄は大会の全会期です。「公式日程のみ」で種目を絞ると参考種目は除かれます。</span></div>
+ </details><div id="grid">${grid()}</div>`}
+ <div id="rows" aria-live="polite">${results(home,only)}</div><p class="note" style="margin-top:18px">${only?'保存先はこのブラウザです。':'会期は現地日付。月をまたぐ大会は両月に表示します。「参考情報」は主催者との照合が必要な日程です。日程の確認は2026年12月18〜23日。'}</p></section>`
 }
 function refresh(){
- $("#grid").innerHTML=grid()
+ $("#grid").innerHTML=grid();wireMonth()
  $("#rows").innerHTML=results(!!$(".homecal"))
 }
 function wire(){
  if(!$("#query"))return
  $("#query").value=query
- $("#query").oninput=e=>{query=e.target.value;refresh()}
- $("#month").onchange=e=>{month=e.target.value;day="";refresh()}
- $("#country").onchange=e=>{country=e.target.value;syncCountry();refresh()}
- $("#tour").onchange=e=>{tour=e.target.value;refresh()}
- $("#verified").onchange=e=>{verified=e.target.checked;refresh()}
- $("#withKey").onchange=e=>{withKey=e.target.checked;refresh()}
+ $("#query").oninput=e=>{query=e.target.value;day="";refresh()}
+ wireMonth()
+ $("#country").onchange=e=>{country=e.target.value;day="";syncCountry();refresh()}
+ $("#tour").onchange=e=>{tour=e.target.value;day="";refresh()}
+ $("#verified").onchange=e=>{verified=e.target.checked;day="";refresh()}
+ $("#withKey").onchange=e=>{withKey=e.target.checked;day="";refresh()}
 }
 function syncCountry(){
  if(location.hash.startsWith("#calendar"))history.replaceState(null,"",calLink())
  $(".countries").outerHTML=regionShortcuts()
 }
 function more(b){
+ if(b.dataset.view&&viewMode!==b.dataset.view){viewMode=b.dataset.view;day="";if(viewMode==="list")month="";refresh();return}
+ if(b.dataset.move){month=String(Math.min(12,Math.max(1,activeMonth()+Number(b.dataset.move))));day="";refresh();return}
+ if(b.hasAttribute("data-resetday")){day="";refresh();return}
  if(b.hasAttribute("data-more")){expanded=true;refresh()}
- if(b.dataset.day){day=b.dataset.day===day?"":b.dataset.day;refresh();$("#rows").scrollIntoView({block:"start"})}
+ if(b.dataset.day){month=String(+b.dataset.day.slice(0,2));day=b.dataset.day===day?"":b.dataset.day;refresh();$("#rows").scrollIntoView({block:"start"})}
  if(b.hasAttribute("data-clear")){
  month=country=tour=query=day="";verified=withKey=expanded=false
  for(const id of ["month","country","tour","query"])$("#"+id).value=""
@@ -392,15 +773,57 @@ function brief(e){
  const c=cities[e.city],v=venues[e.city]
  return `<article><div class="pair muted"><a href="${calLink()}">← 大会カレンダー</a>${save(e,true)}</div>
  <div class="brief"><div class="kicker">${e.tour}　/　${c.country}</div><h1>${e.title}</h1><div class="date">${e.alt?"2027年　会期を確認中":range(e)}</div><p>${c.name}　／　${c.venue}</p></div>
- <section class="block"><div class="kicker">${e.secondary?"Reference　参考情報":"Festival dates　公式日程"}</div><h2>${e.key.length?"主要種目と宿泊日":"大会の会期と開催地"}</h2>
- ${e.alt?altInfo(e):e.secondary?'<p class="notice">日程は外部の大会情報サイトを参照。主催者の最新発表との照合が必要です。</p>':""}
+ ${guideFirst(e)}
+ <section class="block"><div class="kicker">${blocked(e)?"Dates under review　日程要確認":e.secondary?"Reference　参考情報":"Festival dates　公式日程"}</div><h2>${e.key.length?"主要種目と宿泊日":"大会の会期と開催地"}</h2>
+ ${e.alt?altInfo(e):e.hold?`<p class="notice">${e.hold} 予定の書き出しは保留中です。</p>`:e.secondary?'<p class="notice">日程は外部の大会情報サイトを参照。主催者の最新発表との照合が必要です。</p>':""}
  <p>${e.tip}</p>
- ${e.key.map(([n,a,b])=>`<div class="plan"><h3>${n}</h3><p>${fmt(a)}〜 ${fmt(b)}</p><div class="note">初日の前泊から最終日翌日までの宿泊例</div><div class="result">${mm(add(a,-1))} 着 → ${mm(add(b,1))} 発　<b>${(full(b)-full(a))/86400000+2}泊</b></div></div>`).join("")||'<p class="note">当サイトでは全会期のみ掲載しています。種目別の開始日や受付締切は主催者の発表をご確認ください。</p>'}
- ${e.alt?"":`<button class="action" id="ics">${e.secondary?"参考日程":"大会の全会期"}をカレンダーに保存 ↓</button>`}</section>
- <section class="block"><div class="kicker">Access</div><h2>${c.venue}</h2>${v?`<p>${v[3]}</p>${v[4]?ext(v[5],v[4]):""}`:`<p>${c.address}</p>${c.route.map(([t,p])=>`<h3>${t}</h3><p>${p}</p>`).join("")}<h3>宿泊候補</h3>${c.hotels.map(([t,h,p,url])=>ext(url,t)).join("")}${c.sources.map(([t,u])=>ext(u,t)).join("")}`}</section>
- <section class="block"><h2>日程の出典</h2>${(e.links||[]).map(([label,url])=>ext(url,label)).join("")}${e.alt?"":ext(e.url,e.secondary?"大会情報サイト｜日程の参照元":e.tour+"｜主催者の発表")}${e.pdf?ext(e.pdf,"主催者の種目別日程（PDF）"):""}${e.id==="tmt21"?ext("https://somuchpoker.com/news/tmt21-2027-schedule-67-million-guarantees","SoMuchPoker｜会場情報"):""}${e.id==="rdpt"?ext("https://www.globalpokerindex.com/tournaments/2027/taiwan/red-dragon-poker-tour-rdpt-taiwan-2027-85766/","Global Poker Index｜会期"):""}${ext(calLink(),"大会カレンダーに戻る").replace('target="_blank"','').replace("↗","←")}</section></article>`
+ ${e.id==="megastack"?manilaPlan():e.id==="manila-super"?manilaRead():e.id==="aspt-korea"?icnJan:""}
+ ${e.key.map(([n,a,b])=>`<div class="plan"><h3>${(e.secondary||e.keySource)&&!n.includes("参考")?"参考　":""}${n}</h3><p>${fmt(a)}〜 ${fmt(b)}</p><div class="note">初日の前泊から最終日翌日までの宿泊例</div><div class="result">${mm(add(a,-1))} 着 → ${mm(add(b,1))} 発　<b>${(full(b)-full(a))/86400000+2}泊</b></div></div>`).join("")||'<p class="note">当サイトでは全会期のみ掲載しています。種目別の開始日や受付締切は主催者の発表をご確認ください。</p>'}
+ ${blocked(e)?"":`<button class="action" id="ics">${e.secondary?"参考日程":"大会の全会期"}をカレンダーに保存 ↓</button>`}</section>
+ <section class="block"><div class="kicker">Access</div><h2>${c.venue}</h2>${v?`<p>${v[3]}</p>${v[4]?ext(v[5],v[4]):""}`:`<p>${c.address}</p>${e.city==="icn"?busWidget:""}${c.route.map(([t,p])=>`<h3>${t}</h3><p>${p}</p>`).join("")}<h3>宿泊候補</h3>${c.hotels.map(([t,h,p,url])=>ext(url,t)+(e.city==="icn"?"<p>"+p+"</p>":"")).join("")}${c.sources.map(([t,u])=>ext(u,t)).join("")}`}</section>
+ ${manilaStay(e)}${hanoiTrip(e)}
+ ${guideExtra(e)}
+ <section class="block"><h2>会期・種目・旅程の出典</h2><p class="note">会期確認　2026年12月${checkedDay(e)}日${e.key.length?"　／　種目確認　12月"+(e.keyDay||checkedDay(e))+"日":""}</p>${(e.links||[]).map(([label,url])=>ext(url,label)).join("")}${e.alt?"":ext(e.url,e.secondary?"大会情報サイト｜日程の参照元":e.tour+"｜主催者の発表")}${e.pdf?ext(e.pdf,"主催者の種目別日程（PDF）"):""}${e.id==="tmt21"?ext("https://somuchpoker.com/news/tmt21-2027-schedule-67-million-guarantees","SoMuchPoker｜会場情報"):""}${e.id==="rdpt"?ext("https://www.globalpokerindex.com/tournaments/2027/taiwan/red-dragon-poker-tour-rdpt-taiwan-2027-85766/","Global Poker Index｜会期"):""}${ext(calLink(),"大会カレンダーに戻る").replace('target="_blank"','').replace("↗","←")}</section></article>`
 }
 
+
+/* Read-only planning notes. No availability, booking or fares are implied. */
+function guideFirst(e){
+ const c=cities[e.city],unknown=/未発表|確認中|未定|TBA/.test(c.venue+c.name)
+ const main=e.key.find(([name])=>/メイン|^Championship$/.test(name))
+ const start=blocked(e)?"日程を再確認してから手配を":unknown?"会場が決まるまで宿は保留":e.secondary?"まず主催者の発表と照合を":main?"行きたい種目から旅程を決める":"会期のどの日に現地にいたい？"
+ const dates=blocked(e)?(e.alt?"出典で日付が異なります。下の両方の会期を見比べ、変更できない予約は待ちましょう。":"掲載日程は確認中です。変更や取り消しに費用がかかる手配は、主催者の再告知を待ちましょう。"):main?main[0].replace("（参考）","")+"は"+span(main[1],main[2])+((e.secondary||e.keySource)?"（参考）":"")+"。初日が複数ある場合は、現地で出たい組の開始時刻を確認します。":"掲載の会期は大会全体の期間です。目的の種目の初日と決勝日を進行表で確認してから、往復の日付を決めます。"
+ const arrival=unknown?"開催都市と会場の住所が確定したら、最寄りの空港から調べます。前回と同じ空港とは限りません。":({
+  icn:"会場へシャトルで行くなら仁川（ICN）着を選びます。金浦（GMP）着では下の時刻表を使えません。",
+  mnl:"マニラ（MNL）着の便はターミナルを確認。空港からロビーまでの所要時間に、入国と館内移動の時間を足します。",
+  pas:"目的地はパシグのMetrowalk。オカダマニラへ向かう場合の所要時間や車代は当てはまりません。",
+  tpe:"松山（TSA）と桃園（TPE）では移動が変わります。南京復興駅まで乗り換えなしで行けるのは松山です。",
+  cju:"済州空港（CJU）着の便で比較。乗り継ぐ場合は到着と出発が同じ空港か、便ごとに確認します。"
+ })[e.city]||"着陸後の入国、荷物の受け取り、会場への移動も見込んで、開始時刻から逆算します。"
+ const stay=unknown?"会場が分かってから、夜の帰り道と早朝の空港への足を比べます。":({
+  icn:"深夜着なら宿の送迎が終わる時刻とタクシー代を比較。日付が変わってすぐ休むなら前夜分の確保も確認を。",
+  mnl:"夜の移動を減らすなら会場と同じオカダ。朝の便を優先するなら、最終泊だけ空港側に移る案もあります。",
+  pas:"先に荷物を預けられるか確認。会場までの往復の車代も含めて、宿泊費を比べましょう。",
+  cju:"同じリゾート内でもロビーが分かれます。宿泊棟の名前と荷物を預ける場所を控えておきましょう。"
+ })[e.city]||"現地で最後まで過ごすなら翌日発を基準に。最終日の夜も宿泊日数に含め、変更期限を現地時間で確認します。"
+ return `<aside class="tripfirst"><div class="kicker">Before you go　／　予約前の順番</div><h2>${start}</h2><ol>${[["日程",dates],["空港",arrival],["宿",stay]].map(([label,body],i)=>`<li><b>0${i+1}　${label}</b><span>${body}</span></li>`).join("")}</ol></aside>`
+}
+function guideExtra(e){
+ const icn=e.city==="icn",jan=e.id==="aspt-korea"
+ const mnl=["manila-super","megastack"].includes(e.id)
+ if(!mnl&&!icn)return ""
+ const sources=icn?[...cities.icn.sources.slice(0,2),...(jan?[["Peach｜仁川の搭乗手続き","https://www.flypeach.com/lm/ai/airports/airportguide_international/icn"],["Peach｜羽田線","https://www.flypeach.com/lm/st/route/gokorea"]]:[])]:[["JAL｜マニラの搭乗手続き","https://www.jal.co.jp/jp/ja/inter/airport/mnl/info/index.html"],["JAL｜冬ダイヤ",jalWinter]]
+ const table=(heads,rows)=>`<table><thead><tr>${heads.map(x=>`<th scope="col">${x}</th>`).join("")}</tr></thead><tbody>${rows.map(([a,b,c])=>`<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join("")}</tbody></table>`
+ return `<section class="tripback"><div class="kicker">The way home　／　帰国日</div>${mnl?`<h2>月曜の朝に飛ぶか、夜まで過ごすか</h2>
+ <p>${e.id==="megastack"?"3月8日":"2月1日"}（月）にマニラを出る例。JALの手続きは第3ターミナル3階で、出発の3時間前から1時間前までです。</p>
+ ${table(["マニラ発","搭乗手続き","東京着"],[["JL746<br>09:40","06:40〜08:40","月曜 14:45<br>成田"],["JL078<br>23:30","20:30〜22:30","火曜 04:30<br>羽田"]])}
+ <p><b>朝便</b>なら前夜に車と早朝の退室方法を確認。ターミナル入口で当日の航空券を提示できるよう、日付変更後は最新の控えを手元に。</p>
+ <p><b>夜便</b>なら正午の退室から手続き開始まで8時間30分あります。荷物の預かり期限と、ホテルへ取りに戻る時間も計画に入れましょう。</p>`:`<h2>宿から仁川空港へ、何時に出られる？</h2>
+ <p>下の表はホテル発の始発と最終です。帰りの航空券でターミナルを確認し、空港での手続きと乗車時間を差し引いて選びます。</p>
+ ${table(["出発地","T1行き","T2行き"],[["パラダイス<br>シティ","05:00〜23:00","05:05〜23:05"],["ベスト<br>ウェスタン","06:00〜22:00","05:30〜22:00"]])}
+ ${jan?`<p><b>2月1日（月）22:50発のPeach MM808なら</b>、T1の3階で20:20〜22:00に搭乗手続き。搭乗口には22:20までに着く必要があります。</p><p>例えばパラダイスシティの地下1階を19:40に出る便か、ベストウェスタンを19:00に出る便なら、手続き開始までそれぞれ40分、80分。移動と混雑の時間もここに含めて考えます。</p>`:`<p>例えば<b>T1に朝6時までに着きたい場合</b>、ベストウェスタンの始発は6時にホテルを出るため間に合いません。パラダイスシティからなら5時発を検討し、乗れなかった場合の車の手配も確認しておきましょう。</p>`}`}
+ <p class="note">2026年12月23日確認。時刻は現地時間。旅程は編集部の例です。実際の運行は出発前にご確認ください。</p><div class="triplinks">${sources.map(([n,u])=>ext(u,n,"triplink")).join("")}</div></section>`
+}
 
 const $=s=>document.querySelector(s)
 const page=$("#page"), title=document.title
@@ -414,7 +837,7 @@ const photo=c=>`<img src="${pics[c]}" alt="${cities[c].photo}（イメージ）"
 let saved=new Set(),temp=false,filter="all",slide=0,clock
 try{saved=new Set(JSON.parse(localStorage.getItem("pjd.2027")||"[]").filter(id=>events.some(e=>e.id===id)))}catch{temp=true}
 const count=()=>$("#count").textContent=saved.size||""
-const save=(e,full=false)=>`<button class="save" style="${full?'width:auto':''}" data-id="${e.id}" aria-label="${e.title} ${e.alt?"会期確認中":fmt(e.start,false)}を保存" aria-pressed="${saved.has(e.id)}"><svg width="17" height="22" viewBox="0 0 20 24" aria-hidden="true"><path d="M3 2h14v19l-7-5-7 5Z" stroke="currentColor" stroke-width="1.5" fill="${saved.has(e.id)?'currentColor':'none'}"/></svg>${full?(saved.has(e.id)?"保存済み":"保存する"):""}</button>`
+const save=(e,full=false)=>`<button class="save" style="${full?'width:auto':''}" data-id="${e.id}" aria-label="${e.title} ${blocked(e)?"会期確認中":fmt(e.start,false)}を保存" aria-pressed="${saved.has(e.id)}"><svg width="17" height="22" viewBox="0 0 20 24" aria-hidden="true"><path d="M3 2h14v19l-7-5-7 5Z" stroke="currentColor" stroke-width="1.5" fill="${saved.has(e.id)?'currentColor':'none'}"/></svg>${full?(saved.has(e.id)?"保存済み":"保存する"):""}</button>`
 function feature(){
  const e=original[[1,0,2][slide]],c=cities[e.city]
  return `<a href="#${e.id}" class="scene" aria-label="${e.title}のガイド">${photo(e.city)}</a>
@@ -425,7 +848,12 @@ function cards(home=false){
  const h=home?"h2":"h1"
  return `<section class="section"><div class="head"><${h}>都市別ガイド<small>Destinations</small></${h}></div><div class="cards">${["cju","tpe","icn"].map(k=>{
  const c=cities[k],list=original.filter(e=>e.city===k)
- return `<div><a class="scene" href="#${list[0].id}">${photo(k)}</a><div class="sub">${c.en}</div><h3>${c.name}</h3>${list.map(e=>`<a href="#${e.id}">${+e.start.slice(0,2)}月　${e.title} ${arr}</a>`).join("")}</div>`}).join("")}</div></section>`
+ return `<div><a class="scene" href="#${list[0].id}">${photo(k)}</a><div class="sub">${c.en}</div><h3>${c.name}</h3>${list.map(e=>`<a href="#${e.id}">${+e.start.slice(0,2)}月　${e.title} ${arr}</a>`).join("")}</div>`}).join("")}</div>
+ <div class="spring-index"><div class="kicker">Manila & Pasig　／　2027 春</div><h3><a href="#megastack">マニラで迎える日曜、パシグで始まる月曜 ${arr}</a></h3><p>2つの大会をつなぐ宿選び。成田の夕方便と羽田の深夜便で、最初に必要な一泊を確かめる。</p>
+ <a href="#megastack" class="source">3月4〜7日　マニラ・メガスタックのメインと宿泊計算 ${arr}</a>
+ <a href="#metro-mar" class="source">3月8〜14日　パシグの宿と会場への移動 ${arr}</a>
+ <a href="#manila-special" class="source">3月29日〜4月4日　マニラ・スペシャル（参考） ${arr}</a></div>
+ <div class="plan"><div class="kicker">Manila　／　2027.01</div><h3><a href="#manila-super">マニラの土曜に間に合う東京発の便は？ ${arr}</a></h3><p>Manila Super Series 25　金曜の成田発と土曜未明の羽田発で、宿泊数と到着後の過ごし方を比べます。</p></div></section>`
 }
 function schedule(e){
  const d=e.main
@@ -448,16 +876,18 @@ function article(e){
  return `<article><div class="pair muted"><a href="${calLink()}">← 大会カレンダー</a>${save(e,true)}</div>
  <div class="cover"><div><div class="kicker">${c.en} / ${c.region}</div><h1>${e.title} <i>2027</i></h1><p class="date">${range(e)}</p><p>${c.country}・${c.name}　${c.venue}</p></div>${photo(e.city)}</div>
  <div class="jump">${["日程・旅程","会場・移動","宿選び","公式情報"].map((t,i)=>`<button data-part="${i}">${t}</button>`).join("")}</div>
+ ${guideFirst(e)}
  <section class="block"><div class="kicker">01　Schedule</div>${schedule(e)}<button class="action" id="ics">大会の全会期をカレンダーに保存 ↓</button></section>
- <section class="block"><div class="kicker">02　Access</div><h2>${c.lead}</h2><div class="loc"><strong>${c.venue}</strong>${c.address}</div><p>${c.intro}</p>${c.route.map(([heading,p])=>`<h3>${heading}</h3><p>${p}</p>`).join("")}</section>
+ <section class="block"><div class="kicker">02　Access</div><h2>${c.lead}</h2><div class="loc"><strong>${c.venue}</strong>${c.address}</div><p>${c.intro}</p>${e.city==="icn"?busWidget:""}${c.route.map(([heading,p])=>`<h3>${heading}</h3><p>${p}</p>`).join("")}</section>
  <section class="block"><div class="kicker">03　Stay</div><h2>${c.name}の宿を選ぶ</h2>${c.hotels.map(([name,head,body,url])=>`<h3>${name}</h3><div class="muted">${head}</div><p>${body}</p>${ext(url,"ホテル公式サイト","action")}`).join("")}</section>
- <section class="block"><div class="kicker">04　Sources</div><h2>予約前の確認先</h2><p class="note">2026年12月18日確認。大会日程は主催者発表、宿泊日数は編集部の試算です。大会の変更や交通機関のダイヤ改正にご注意ください。</p>${ext("https://www.theasianpokertour.com/"+(e.lang||"")+"series/"+e.slug+"/events","Asian Poker Tour｜"+e.title+" 2027 大会日程")}${c.sources.map(([name,url])=>ext(url,name)).join("")}${c.hotels.map(([name,,,url])=>ext(url,name)).join("")}</section>
- <section class="block"><h3>ほかの大会</h3>${events.filter(x=>x.id!==e.id&&x.city===e.city).map(x=>`<a class="source" href="#${x.id}">${fmt(x.start,false)}　${x.title}　／　${cities[x.city].name} ${arr}</a>`).join("")}</section></article>`
+ ${guideExtra(e)}
+ <section class="block"><div class="kicker">04　Sources</div><h2>予約前の確認先</h2><p class="note">会期${e.main?"・メイン":""}は2026年12月${checkedDay(e)}日確認。${e.city==="icn"?"空港交通は12月23日、宿の紹介は12月18日確認。":"交通・宿は12月18日確認。"}大会日程は主催者発表、宿泊日数は編集部の試算です。大会の変更や交通機関のダイヤ改正にご注意ください。</p>${ext("https://www.theasianpokertour.com/"+(e.lang||"")+"series/"+e.slug+"/events","Asian Poker Tour｜"+e.title+" 2027 大会日程")}${c.sources.map(([name,url])=>ext(url,name)).join("")}${c.hotels.map(([name,,,url])=>ext(url,name)).join("")}</section>
+ <section class="block"><h3>ほかの大会</h3>${events.filter(x=>x.id!==e.id&&x.city===e.city).map(x=>`<a class="source" href="#${x.id}">${blocked(x)?"日程要確認":(x.secondary?"参考　":"")+fmt(x.start,false)}　${x.title}　／　${cities[x.city].name} ${arr}</a>`).join("")}</section></article>`
 }
 function download(e){
- if(e.alt)return
+ if(blocked(e))return
  const dt=s=>"2027"+s.replace("-","")
- const body=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Poker Japan Daily//Travel//JA","BEGIN:VEVENT","UID:"+e.id+"-2027@pokernews.site","DTSTAMP:"+new Date().toISOString().replace(/[-:]/g,"").split(".")[0]+"Z","DTSTART;VALUE=DATE:"+dt(e.start),"DTEND;VALUE=DATE:"+dt(add(e.end,1)),"SUMMARY:"+(e.secondary?"[参考] ":"")+e.title+" 2027（全会期）","LOCATION:"+cities[e.city].name+" / "+cities[e.city].venue,"URL:https://pokernews.site/#"+e.id,"END:VEVENT","END:VCALENDAR",""].join("\r\n")
+ const body=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Poker Japan Daily//Travel//JA","BEGIN:VEVENT","UID:"+e.id+"-2027@pokernews.site","DTSTAMP:"+new Date().toISOString().replace(/[-:]/g,"").split(".")[0]+"Z","DTSTART;VALUE=DATE:"+dt(e.start),"DTEND;VALUE=DATE:"+dt(add(e.end,1)),"SUMMARY:"+(e.secondary?"[参考] ":"")+e.title+" 2027（全会期）","LOCATION:"+cities[e.city].name+" / "+cities[e.city].venue,"URL:"+e.url,"END:VEVENT","END:VCALENDAR",""].join("\r\n")
  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([body],{type:"text/calendar;charset=utf-8"}));a.download=e.id+"-2027.ics";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
 }
 let current
@@ -470,7 +900,7 @@ function render(){
  }
  current=events.find(e=>e.id===key)
  document.title=current?current.title+" 2027｜"+cities[current.city].name+"の大会日程・会場｜Poker Japan Daily":key==="calendar"?(country||"アジア")+"のポーカー大会カレンダー 2027｜Poker Japan Daily":title
- if(current){page.innerHTML=current.brief?brief(current):article(current);if(current.main){calc(current);$("#flight").onchange=$("#arrival").onchange=()=>calc(current)}if(!current.alt)$("#ics").onclick=()=>download(current)}
+ if(current){page.innerHTML=current.brief?brief(current):article(current);if(current.main){calc(current);$("#flight").onchange=$("#arrival").onchange=()=>calc(current)}if(current.city==="icn")wireBus();if(current.id==="megastack")wireMega();if(!blocked(current))$("#ics").onclick=()=>download(current)}
  else if(["guides","saved","calendar"].includes(key))page.innerHTML=`<div class="inner">${key==="guides"?cards():calendar(key==="saved")}</div>`
  else page.innerHTML=`<section class="hero" aria-label="今号の特集" aria-live="polite">${feature()}</section>${calendar(false,true)}${cards(true)}`
  wire();count();window.scrollTo(0,0)
